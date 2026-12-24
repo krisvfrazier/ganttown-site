@@ -267,8 +267,8 @@
     <p>We use Google Analytics to measure visits, pricing clicks, checkout starts and successful Windows waitlist signups. We do not send form contents with these events. To exclude this browser from our site analytics and Meta pixel, <a class="inline" href="/#exclude-visits">turn tracking off</a>. To undo that choice, <a class="inline" href="/#include-visits">turn tracking on</a>. This preference uses local browser storage, applies on subsequent page loads and does not control the separate checkout site.</p>
 
     <h2>Purchases</h2>
-    <p>When you choose a license, Google Analytics may add a temporary identifier to the checkout link so a purchase can be attributed to the visit. The hosted checkout can report transaction IDs, currency and amounts to Google Analytics. A click alone does not count as a sale.</p>
-    <p>Checkout is handled by Lemon Squeezy. Card details go to them. After a purchase you get a license key and a download link. To move a license off a machine, use <a class="inline" href="https://ownsuite.io/deactivate">Manage Licenses</a>.</p>
+    <p>When you click a purchase button, Google Analytics records the plan and its listed price as a checkout start. A click alone does not count as a sale.</p>
+    <p>Stripe handles checkout and collects your payment details. After payment, we use your email address and order details to issue your license and send your key and download link through Postmark. To move a license off a machine, use <a class="inline" href="https://ownsuite.io/deactivate">Manage Licenses</a>.</p>
 
     <h2>Forms</h2>
     <p>The Windows waitlist on the homepage, and the form on the feedback page, are sent through Formspree. We receive the email address you type. On the feedback form we also receive the message. We use that to reply, or to send the one Windows note you asked for.</p>

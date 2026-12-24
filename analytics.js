@@ -1,8 +1,8 @@
-// Only the payment provider reports purchases. Never infer payment from a URL or click.
+// Checkout clicks measure intent. Confirm completed payments in Stripe.
 (function () {
   'use strict';
   const id = 'G-E3KC9J6758';
-  const checkout = 'ownsuite.lemonsqueezy.com';
+  const checkout = 'buy.stripe.com';
   const key = 'ganttown.excludeVisits';
   const command = location.hash;
   const preferences = ['#exclude-visits', '#include-visits'];
@@ -33,7 +33,6 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = gtag;
-  gtag('set', 'linker', { domains: [checkout] });
   gtag('js', new Date());
   gtag('config', id);
   const tag = document.createElement('script');
@@ -45,7 +44,7 @@
   document.querySelectorAll('a.plan-cta').forEach(function (link) {
     const tier = link.dataset.tier;
     const price = Number(link.dataset.price);
-    if (link.hostname !== checkout || !tier || !(price > 0)) return;
+    if (link.protocol !== "https:" || link.hostname !== checkout || !tier || !(price > 0)) return;
     link.addEventListener('click', function () {
       gtag('event', 'begin_checkout', {
         currency: 'USD', value: price,
