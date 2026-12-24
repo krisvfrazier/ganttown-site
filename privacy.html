@@ -83,7 +83,7 @@
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; line-height:1.6; }
 
-    nav {
+    body > nav {
       position:fixed; top:0; left:0; right:0; z-index:100;
       background:rgba(10,15,30,0.88); backdrop-filter:blur(12px);
       border-bottom:1px solid var(--border);
@@ -210,7 +210,7 @@
     .footer-copy { font-size:12px; color:#334155; }
 
     @media(max-width:768px) {
-      nav { padding:0 20px; }
+      body > nav { padding:0 20px; }
       .article { padding:100px 20px 30px; }
       .nav-right { display:none; }
       .nav-toggle { display:flex; }

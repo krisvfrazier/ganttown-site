@@ -44,7 +44,7 @@
       "height": 1097
     },
     "datePublished": "2026-11-14",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-24",
     "author": { "@type": "Organization", "name": "OwnSuite" },
     "publisher": {
       "@type": "Organization",
@@ -83,7 +83,7 @@
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; line-height:1.6; }
 
-    nav {
+    body > nav {
       position:fixed; top:0; left:0; right:0; z-index:100;
       background:rgba(10,15,30,0.88); backdrop-filter:blur(12px);
       border-bottom:1px solid var(--border);
@@ -210,7 +210,7 @@
     .footer-copy { font-size:12px; color:#334155; }
 
     @media(max-width:768px) {
-      nav { padding:0 20px; }
+      body > nav { padding:0 20px; }
       .article { padding:100px 20px 30px; }
       .nav-right { display:none; }
       .nav-toggle { display:flex; }
@@ -254,12 +254,13 @@
     </nav>
     <span class="article-eyebrow">Import</span>
     <h1>Open a Microsoft Project file on a Mac</h1>
-    <p class="updated">November 14, 2026</p>
+    <p class="updated">Updated December 24, 2026</p>
     <p class="lede">Microsoft Project's desktop app runs on Windows. On a Mac, GanttOWN can take the XML export of that plan and save it as a .gantt file you open from Finder.</p>
     <figure>
       <img src="/images/schedule.png" width="2000" height="1097" alt="GanttOWN on Mac showing the Hendricks Remodel schedule, with phases, dependency arrows, a red critical path, and today's date."/>
       <figcaption class="gantt-cap">The schedule in GanttOWN: phases, dependency arrows, and the critical path in red.</figcaption>
     </figure>
+    <p>Still choosing a scheduling tool? Check whether <a class="inline" href="/microsoft-project-alternative-for-mac">GanttOWN fits your Microsoft Project workflow</a> before converting the file.</p>
     <h2>Save the plan as XML</h2>
     <ul class="plain">
       <li>In Microsoft Project, choose File → Save As → XML.</li>
