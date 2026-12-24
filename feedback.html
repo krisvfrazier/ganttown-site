@@ -21,7 +21,7 @@
   <meta property="og:title" content="Feedback | GanttOWN"/>
   <meta property="og:description" content="Report a bug, share a suggestion, or leave a comment about GanttOWN. We read every message."/>
   <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://ganttown.com/feedback.html"/>
+  <meta property="og:url" content="https://ganttown.com/feedback"/>
   <meta property="og:image" content="https://ganttown.com/images/schedule.png"/>
   <meta property="og:image:width" content="2000"/>
   <meta property="og:image:height" content="1097"/>
@@ -29,7 +29,7 @@
   <meta property="og:site_name" content="GanttOWN"/>
   <meta property="og:locale" content="en_US"/>
   <meta name="robots" content="noindex, follow"/>
-  <link rel="canonical" href="https://ganttown.com/feedback.html"/>
+  <link rel="canonical" href="https://ganttown.com/feedback"/>
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -46,6 +46,7 @@
       --amber:   #f59e0b;
     }
     html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; line-height:1.6; }
 
     nav {
@@ -65,7 +66,7 @@
     .nav-cta { background:var(--indigo); color:#fff; font-size:13px; font-weight:600; padding:7px 16px; border-radius:7px; text-decoration:none; transition:opacity 0.2s; }
     .nav-cta:hover { opacity:0.85; }
 
-    .nav-toggle { display:none; flex-direction:column; justify-content:center; gap:5px; width:40px; height:40px; padding:8px; background:none; border:none; cursor:pointer; }
+    .nav-toggle { display:none; flex-direction:column; justify-content:center; gap:5px; width:44px; height:44px; padding:10px; background:none; border:none; cursor:pointer; }
     .nav-toggle span { display:block; width:22px; height:2px; border-radius:2px; background:var(--text); transition:transform 0.25s, opacity 0.2s; }
     .nav-toggle.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
     .nav-toggle.open span:nth-child(2) { opacity:0; }
@@ -116,6 +117,7 @@
       padding:12px 16px; color:var(--text); font-size:14px; font-family:'Inter',sans-serif;
       outline:none; transition:border-color 0.18s;
     }
+    @media(max-width:768px) { .fb-input, .fb-textarea { font-size:16px; } }
     .fb-input:focus, .fb-textarea:focus { border-color:var(--indigo); }
     .fb-input::placeholder, .fb-textarea::placeholder { color:#475569; }
     .fb-textarea { resize:vertical; min-height:150px; line-height:1.7; }
@@ -260,15 +262,15 @@
     </a>
     <div class="footer-tagline">Your schedule. Your rules.</div>
     <div class="footer-links">
-      <a href="/what-is-a-gantt-chart.html">What Is a Gantt Chart?</a>
-      <a href="/omniplan-alternative.html">OmniPlan Alternative</a>
-      <a href="/merlin-project-alternative.html">Merlin Alternative</a>
-      <a href="/import-microsoft-project-on-mac.html">Open Microsoft Project on a Mac</a>
+      <a href="/what-is-a-gantt-chart">What Is a Gantt Chart?</a>
+      <a href="/omniplan-alternative">OmniPlan Alternative</a>
+      <a href="/merlin-project-alternative">Merlin Alternative</a>
+      <a href="/import-microsoft-project-on-mac">Open Microsoft Project on a Mac</a>
       <a href="/#features">Features</a>
       <a href="/#pricing">Pricing</a>
       <a href="/#faq">FAQ</a>
-      <a href="/feedback.html">Feedback</a>
-      <a href="/privacy.html">Privacy</a>
+      <a href="/feedback">Feedback</a>
+      <a href="/privacy">Privacy</a>
       <a href="https://ownsuite.io">OwnSuite</a>
       <a href="https://ownsuite.io/deactivate">Manage Licenses</a>
       <a href="mailto:hello@ownsuite.io">Contact</a>

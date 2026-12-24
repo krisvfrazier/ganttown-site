@@ -25,7 +25,7 @@
   <meta property="og:title" content="Gantt Chart Software for Mac. Buy Once | GanttOWN"/>
   <meta property="og:description" content="Gantt chart software for Mac that you buy once, from $49. Works offline on macOS 13 or later. Phases, dependencies, critical path, and PDF reports."/>
   <meta property="og:type" content="website"/>
-  <meta property="og:url" content="https://ganttown.com"/>
+  <meta property="og:url" content="https://ganttown.com/"/>
   <meta property="og:image" content="https://ganttown.com/images/schedule.png"/>
   <meta property="og:image:width" content="2000"/>
   <meta property="og:image:height" content="1097"/>
@@ -35,7 +35,7 @@
   <meta name="twitter:description" content="Buy it once, from $49. Works offline on macOS 13 or later. The plan stays in a .gantt file."/>
   <meta name="twitter:image" content="https://ganttown.com/images/schedule.png"/>
   <meta name="twitter:image:alt" content="GanttOWN on Mac showing a remodel schedule with phases, dependencies, and the critical path."/>
-  <link rel="canonical" href="https://ganttown.com"/>
+  <link rel="canonical" href="https://ganttown.com/"/>
 
   <script type="application/ld+json">
   {
@@ -57,7 +57,7 @@
       {
         "@type": "WebPage",
         "@id": "https://ganttown.com/#webpage",
-        "url": "https://ganttown.com",
+        "url": "https://ganttown.com/",
         "name": "Gantt Chart Software for Mac. Buy Once | GanttOWN",
         "description": "Gantt chart software for Mac that you buy once, from $49. Works offline on macOS 13 or later.",
         "isPartOf": { "@id": "https://ganttown.com/#website" },
@@ -73,7 +73,7 @@
       {
         "@type": "WebSite",
         "@id": "https://ganttown.com/#website",
-        "url": "https://ganttown.com",
+        "url": "https://ganttown.com/",
         "name": "GanttOWN",
         "publisher": { "@id": "https://ganttown.com/#organization" },
         "inLanguage": "en"
@@ -82,7 +82,7 @@
         "@type": "SoftwareApplication",
         "@id": "https://ganttown.com/#app",
         "name": "GanttOWN",
-        "url": "https://ganttown.com",
+        "url": "https://ganttown.com/",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "Project management",
         "operatingSystem": "macOS 13 or later",
@@ -233,7 +233,8 @@
       --emerald: #10b981;
       --amber:   #f59e0b;
     }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; scroll-padding-top:60px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); min-height:100vh; line-height:1.6; }
 
     nav {
@@ -254,7 +255,7 @@
     .nav-cta:hover { opacity:0.85; }
 
     /* Mobile nav: hamburger + dropdown menu (hidden on desktop) */
-    .nav-toggle { display:none; flex-direction:column; justify-content:center; gap:5px; width:40px; height:40px; padding:8px; background:none; border:none; cursor:pointer; }
+    .nav-toggle { display:none; flex-direction:column; justify-content:center; gap:5px; width:44px; height:44px; padding:10px; background:none; border:none; cursor:pointer; }
     .nav-toggle span { display:block; width:22px; height:2px; border-radius:2px; background:var(--text); transition:transform 0.25s, opacity 0.2s; }
     .nav-toggle.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
     .nav-toggle.open span:nth-child(2) { opacity:0; }
@@ -554,9 +555,9 @@
     <div class="nav-right">
       <a href="#features" class="nav-link">Features</a>
       <a href="#pricing" class="nav-link">Pricing</a>
-      <a href="/what-is-a-gantt-chart.html" class="nav-link">What Is a Gantt Chart?</a>
+      <a href="/what-is-a-gantt-chart" class="nav-link">What Is a Gantt Chart?</a>
       <a href="#faq" class="nav-link">FAQ</a>
-      <a href="/feedback.html" class="nav-link">Feedback</a>
+      <a href="/feedback" class="nav-link">Feedback</a>
       <a href="mailto:hello@ownsuite.io" class="nav-link">Contact</a>
       <a href="#pricing" class="nav-cta">Get GanttOWN →</a>
     </div>
@@ -569,9 +570,9 @@
     <a href="#features" class="mobile-link">Features</a>
     <a href="#screenshots" class="mobile-link">Screenshots</a>
     <a href="#pricing" class="mobile-link">Pricing</a>
-    <a href="/what-is-a-gantt-chart.html" class="mobile-link">What Is a Gantt Chart?</a>
+    <a href="/what-is-a-gantt-chart" class="mobile-link">What Is a Gantt Chart?</a>
     <a href="#faq" class="mobile-link">FAQ</a>
-    <a href="/feedback.html" class="mobile-link">Feedback</a>
+    <a href="/feedback" class="mobile-link">Feedback</a>
     <a href="mailto:hello@ownsuite.io" class="mobile-link">Contact</a>
     <a href="#pricing" class="mobile-link mobile-cta">Get GanttOWN →</a>
   </div>
@@ -623,7 +624,7 @@
       <span>Works offline</span>
       <span>Audit trail</span>
     </div>
-    <p class="feature-more">Bring a plan across from Excel, CSV, or a <a href="/import-microsoft-project-on-mac.html">Microsoft Project file</a>.<br/>New to the format? <a href="/what-is-a-gantt-chart.html">What is a Gantt chart?</a></p>
+    <p class="feature-more">Bring a plan across from Excel, CSV, or a <a href="/import-microsoft-project-on-mac">Microsoft Project file</a>.<br/>New to the format? <a href="/what-is-a-gantt-chart">What is a Gantt chart?</a></p>
     </div>
   </section>
 
@@ -654,7 +655,7 @@
 
   <!-- Lightbox -->
   <div class="lightbox" id="lightbox" onclick="document.getElementById('lightbox').classList.remove('open')">
-    <img id="lightbox-img" src="" alt="Screenshot"/>
+    <img id="lightbox-img" alt="Screenshot"/>
   </div>
 
   <script>
@@ -731,7 +732,7 @@
           <div class="ss-gallery">
             <div class="ss-stage" onclick="ssZoom()">
               ${multi ? `<button class="ss-nav ss-prev" aria-label="Previous" onclick="event.stopPropagation();ssStep(-1)">‹</button>` : ''}
-              <img id="ssStageImg" src="${ssUrl(cur.src)}" width="2000" height="1097" alt="${cur.cap}"/>
+              <img id="ssStageImg" loading="lazy" decoding="async" src="${ssUrl(cur.src)}" width="2000" height="1097" alt="${cur.cap}"/>
               ${multi ? `<button class="ss-nav ss-next" aria-label="Next" onclick="event.stopPropagation();ssStep(1)">›</button>` : ''}
               <span class="ss-zoom-hint">⤢ Click to enlarge</span>
             </div>
@@ -741,7 +742,7 @@
             </div>
             ${multi ? `<div class="ss-thumbs">${d.shots.map((s,n) => `
               <button class="ss-thumb${n===ssShot?' active':''}" aria-label="View screenshot ${n+1}" onclick="ssGo(${n})">
-                <img src="${ssUrl(s.src)}" alt=""/>
+                <img loading="lazy" decoding="async" fetchpriority="low" src="${ssUrl(s.src)}" alt=""/>
               </button>`).join('')}</div>` : ''}
           </div>
         </div>`;
@@ -749,7 +750,9 @@
 
     function ssUpdateStage() {
       const d = SS_DATA[ssActive], cur = d.shots[ssShot];
-      document.getElementById('ssStageImg').src = ssUrl(cur.src);
+      const stage = document.getElementById('ssStageImg');
+      stage.src = ssUrl(cur.src);
+      stage.alt = cur.cap;
       document.getElementById('ssCap').textContent = cur.cap;
       const ct = document.getElementById('ssCount');
       if (ct) ct.textContent = (ssShot+1) + ' / ' + d.shots.length;
@@ -762,9 +765,13 @@
       ssUpdateStage();
     }
     function ssGo(n) { ssShot = n; ssUpdateStage(); }
-    function ssZoom() { ssLight(ssUrl(SS_DATA[ssActive].shots[ssShot].src)); }
+    function ssZoom() {
+      const shot = SS_DATA[ssActive].shots[ssShot];
+      ssLight(ssUrl(shot.src), shot.cap);
+    }
 
-    function ssLight(src) {
+    function ssLight(src, caption) {
+      document.getElementById('lightbox-img').alt = caption;
       document.getElementById('lightbox-img').src = src;
       document.getElementById('lightbox').classList.add('open');
     }
@@ -837,7 +844,7 @@
       <div class="pc-row"><div class="pc-info"><strong>Business</strong><span>Up to 150 people</span></div><div class="pc-price">$299</div></div>
       <p class="pc-foot">Pay once. Solo keeps the feature set you bought, with bug and security fixes. Team and Business also include later features. Checkout is on your Mac.</p>
     </div>
-    <p class="scale-line"><span class="scale-kicker">For scale</span><span class="scale-facts"><span>OmniPlan 4 <b>$199.99</b> once, or a year.</span><span>Merlin Project <b>$229.99</b> a year.</span></span><a href="/omniplan-alternative.html">Compare them</a></p>
+    <p class="scale-line"><span class="scale-kicker">For scale</span><span class="scale-facts"><span>OmniPlan 4 <b>$199.99</b> once, or a year.</span><span>Merlin Project <b>$229.99</b> a year.</span></span><a href="/omniplan-alternative">Compare them</a></p>
     <div class="refund-note">
       <div class="rn-icon">🛟</div>
       <div>
@@ -855,8 +862,8 @@
       <h2 style="font-size:clamp(20px,3vw,26px);font-weight:800;letter-spacing:-0.4px;margin-bottom:10px;color:#f1f5f9;">Windows is in progress.</h2>
       <p style="font-size:14.5px;color:#94a3b8;line-height:1.7;margin-bottom:18px;">The Mac app is ready today, for macOS 13 or later. If you need Windows, leave your email. One note when it ships, and nothing else.</p>
       <form id="waitlist-form" action="https://formspree.io/f/xvzyllvy" method="POST" style="display:flex;flex-wrap:wrap;gap:10px;max-width:420px;margin:0 auto 16px;">
-        <input type="email" name="email" placeholder="you@company.com" required
-          style="flex:1;min-width:0;background:#1e293b;border:1px solid #334155;border-radius:8px;padding:12px 16px;color:#f1f5f9;font-size:14px;font-family:'Inter',sans-serif;outline:none;"/>
+        <input type="email" name="email" autocomplete="email" aria-label="Email for Windows release updates" placeholder="you@company.com" required
+          style="flex:1;min-width:0;background:#1e293b;border:1px solid #334155;border-radius:8px;padding:12px 16px;color:#f1f5f9;font-size:16px;font-family:'Inter',sans-serif;"/>
         <button type="submit" id="waitlist-btn"
           style="background:linear-gradient(135deg,#6366f1,#8b5cf6);color:#fff;font-size:14px;font-weight:700;padding:12px 22px;border-radius:8px;border:none;cursor:pointer;white-space:nowrap;font-family:'Inter',sans-serif;">
           Notify Me →
@@ -877,7 +884,7 @@
         <div class="faq-item"><div class="faq-q">Can my team collaborate on the same file?</div><div class="faq-a">On Team and Business, save the .gantt file in a shared folder. While someone has it open, the next person can open it read-only. A password decides who can sign in. The password is a lock, not encryption, so keep a confidential file in a protected folder.</div></div>
         <div class="faq-item"><div class="faq-q">What's the difference between the tiers?</div><div class="faq-a">Solo is $49 for up to 5 people, with one shared password and full edit access. Team is $149 for up to 20, and Business is $299 for up to 150. Team and Business add PM and member roles, separate passwords, inboxes, date-change approvals, a project log, and an audit trail.</div></div>
         <div class="faq-item"><div class="faq-q">Mac or Windows?</div><div class="faq-a">Mac is ready today. GanttOWN needs macOS 13 or later, runs on Intel and Apple Silicon from one download, and is notarized by Apple. Windows is in progress. Leave your email on this page and we will send one note when it ships. A license key works on either platform.</div></div>
-        <div class="faq-item"><div class="faq-q">Can I import my existing plans?</div><div class="faq-a">Yes. Import Excel (.xlsx and .xls), CSV, or a <a href="/import-microsoft-project-on-mac.html">Microsoft Project XML file</a>. That brings across phases, owners, progress, dependencies, and milestones. A .mpp file needs File → Save As → XML in Microsoft Project first. You can export Excel, a PDF report, or a PNG, and you can print from the app.</div></div>
+        <div class="faq-item"><div class="faq-q">Can I import my existing plans?</div><div class="faq-a">Yes. Import Excel (.xlsx and .xls), CSV, or a <a href="/import-microsoft-project-on-mac">Microsoft Project XML file</a>. That brings across phases, owners, progress, dependencies, and milestones. A .mpp file needs File → Save As → XML in Microsoft Project first. You can export Excel, a PDF report, or a PNG, and you can print from the app.</div></div>
         <div class="faq-item"><div class="faq-q">Does it support phases and dependencies?</div><div class="faq-a">Yes. Group tasks into phases that show their combined progress and collapse with one click. Link tasks with dependencies (with optional lag in working days) so late work pushes everything after it, and the critical path is highlighted automatically. Schedules can skip weekends and holidays.</div></div>
         <div class="faq-item"><div class="faq-q">Is there a trial, or can I get a refund?</div><div class="faq-a">Instead of a limited trial, you get the full app with a 14-day refund window. Buy any tier, use every feature on a real project, and if it isn't right for you, email hello@ownsuite.io within 14 days. We process refunds within 24 hours, no questions asked.</div></div>
         <div class="faq-item"><div class="faq-q">What if I need help?</div><div class="faq-a">Email us at hello@ownsuite.io. We're a small team and we actually respond.</div></div>
@@ -892,15 +899,15 @@
     </a>
     <div class="footer-tagline">Your schedule. Your rules.</div>
     <div class="footer-links">
-      <a href="/what-is-a-gantt-chart.html">What Is a Gantt Chart?</a>
-      <a href="/omniplan-alternative.html">OmniPlan Alternative</a>
-      <a href="/merlin-project-alternative.html">Merlin Alternative</a>
-      <a href="/import-microsoft-project-on-mac.html">Open Microsoft Project on a Mac</a>
+      <a href="/what-is-a-gantt-chart">What Is a Gantt Chart?</a>
+      <a href="/omniplan-alternative">OmniPlan Alternative</a>
+      <a href="/merlin-project-alternative">Merlin Alternative</a>
+      <a href="/import-microsoft-project-on-mac">Open Microsoft Project on a Mac</a>
       <a href="#features">Features</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      <a href="/feedback.html">Feedback</a>
-      <a href="/privacy.html">Privacy</a>
+      <a href="/feedback">Feedback</a>
+      <a href="/privacy">Privacy</a>
       <a href="https://ownsuite.io">OwnSuite</a>
       <a href="https://ownsuite.io/deactivate">Manage Licenses</a>
       <a href="mailto:hello@ownsuite.io">Contact</a>
