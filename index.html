@@ -133,7 +133,7 @@
         "name": "Does it really work without the internet?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Once GanttOWN is installed, you can open, edit, and save a project with no connection. The plan is a .gantt file on your Mac. There is no cloud account for the project itself."
+          "text": "Yes. Once GanttOWN is activated, you can open, edit, and save a project with no connection. The plan is a .gantt file on your Mac. There is no cloud account for the project itself."
         }
       },
       {
@@ -141,7 +141,7 @@
         "name": "Does GanttOWN ever need an online connection?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Only to activate or deactivate a license, and to check for updates. Day-to-day planning stays on your machine. You will want a connection the first time you set up a license or move it to another Mac."
+          "text": "You need internet access to activate or deactivate a license. GanttOWN also checks your license and looks for updates when online. Once activated, you can plan offline."
         }
       },
       {
@@ -165,7 +165,7 @@
         "name": "What's the difference between the tiers?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Solo is $49 for up to 5 people, with one shared password and full edit access. Team is $149 for up to 20, and Business is $299 for up to 150. Team and Business add PM and member roles, separate passwords, inboxes, date-change approvals, a project log, and an audit trail."
+          "text": "Solo is $49 for up to 5 people, with an optional shared password and full edit access. Team is $149 for up to 20, and Business is $299 for up to 150. Team and Business add PM and member roles, separate passwords, inboxes, date-change approvals, a project log, and an audit trail."
         }
       },
       {
@@ -266,7 +266,7 @@
     .mobile-cta { margin-top:10px; text-align:center; font-weight:600; color:#fff; background:var(--indigo); border-radius:8px; border-bottom:none; }
 
     .hero { padding:118px 40px 72px; text-align:center; position:relative; overflow:visible; }
-    .hero::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:900px; height:500px; background:radial-gradient(ellipse,rgba(99,102,241,0.13) 0%,transparent 70%); pointer-events:none; }
+    .hero::before { content:''; position:absolute; top:0; left:50%; transform:translateX(-50%); width:min(900px,100%); height:500px; background:radial-gradient(ellipse,rgba(99,102,241,0.13) 0%,transparent 70%); pointer-events:none; }
     .hero-eyebrow { display:inline-flex; align-items:center; gap:8px; background:rgba(99,102,241,0.1); border:1px solid rgba(99,102,241,0.25); border-radius:20px; padding:5px 14px; font-size:12px; font-weight:600; color:#a5b4fc; margin-bottom:28px; letter-spacing:0.5px; }
     .hero h1 { font-size:clamp(32px,5vw,56px); font-weight:800; letter-spacing:-1.4px; line-height:1.02; margin-bottom:18px; }
     .hero h1 .line { display:block; }
@@ -304,7 +304,7 @@
     .hero-explore { display:none; }
     .hero-mac-note { display:none; }
     .pricing-mac-note { display:none; }
-    .pricing-compact { display:none; }
+
 
     .features {
       padding:80px 40px; width:100%; max-width:none; margin:0; position:relative;
@@ -467,7 +467,7 @@
       .nav-toggle { display:flex; }
       .mobile-menu { display:flex; }
 
-      /* ── MOBILE: lead with information, invite to Mac (not a hard buy push) ── */
+      /* Mobile layout */
       .hero { display:block; padding-top:120px; padding-bottom:64px; text-align:center; }
       .hero-sub { margin:0 auto 32px; }
       .hero-actions { justify-content:center; }
@@ -493,24 +493,11 @@
       .screenshots { order:2; background:linear-gradient(180deg, #0a0f1e 0%, #111827 180px, #111827 100%); }
       .features    { order:3; background:linear-gradient(180deg, #111827 0%, #000 260px, #000 calc(100% - 140px), #111827 100%); }
 
-      /* collapse the three pricing cards into one compact summary */
-      .pricing-grid, .pricing-note { display:none; }
-      .pricing-compact {
-        display:block; max-width:420px; margin:36px auto 0;
-        border:1px solid var(--border); border-radius:14px; overflow:hidden;
-        background:var(--surface);
-      }
-      .pc-row {
-        display:flex; align-items:center; justify-content:space-between; gap:16px;
-        padding:16px 18px; border-bottom:1px solid var(--border);
-      }
-      .pc-row.featured { background:linear-gradient(135deg,rgba(99,102,241,0.14),rgba(139,92,246,0.08)); }
-      .pc-info strong { display:block; font-size:15px; font-weight:700; }
-      .pc-info span { font-size:12px; color:var(--muted); }
-      .pc-price { font-size:24px; font-weight:800; letter-spacing:-0.5px; }
-      .pc-foot {
-        padding:16px 18px; font-size:12.5px; line-height:1.6; color:var(--subtle);
-      }
+      .pricing-grid { grid-template-columns:minmax(0,1fr); max-width:460px; margin:28px auto 0; }
+      .plan-card { padding:24px 20px; }
+      .plan-cta { min-height:46px; display:flex; align-items:center; justify-content:center; }
+      .pricing-mac-note { margin:12px auto 16px; }
+      .pricing-note { line-height:1.6; }
     }
     @media(max-width:480px) {
       #waitlist-form { flex-direction:column; }
@@ -572,7 +559,7 @@
       </ul>
     </div>
     <img class="hero-shot" src="/images/schedule.png" width="2000" height="1097" fetchpriority="high" decoding="async" alt="GanttOWN on Mac showing the Hendricks Remodel schedule, with phases, dependency arrows, a red critical path, and today's date."/>
-    <p class="hero-mac-note">GanttOWN is a Mac app for macOS 13 or later. Have a look around. When you're ready, open this page on your Mac to buy it.</p>
+    <p class="hero-mac-note">GanttOWN requires macOS 13 or later. <a href="#pricing" style="color:inherit">Compare plans</a> and get your license by email.</p>
   </section>
 
   <section class="features" id="features">
@@ -765,7 +752,7 @@
     <div class="pricing-inner">
     <div class="section-label">Pricing</div>
     <h2 class="section-title">Pay once. No subscription.</h2>
-    <p class="pricing-mac-note">Have a browse. GanttOWN runs on Mac, so head there when you're ready to buy.</p>
+    <p class="pricing-mac-note">Buy here and install on your Mac later. Use an email you can access on your Mac. You’ll need macOS 13 or later and an internet connection for activation.</p>
     <p class="feature-more"><a href="/gantt-chart-software-without-subscription">Compare one-time licenses and see which updates are included</a></p>
     <p class="feature-more">Already have a license? <a href="/download">Get the Mac installer</a></p>
     <div class="pricing-grid">
@@ -795,7 +782,7 @@
           <li>Date change requests &amp; PM approval workflow</li>
           <li>PM-to-member messaging via task notes</li>
           <li>Project log: shared running team journal</li>
-          <li>Full audit log of every action</li>
+          <li>Audit log for approvals, password changes and key project events</li>
           <li>Future feature updates included</li>
           <li>Priority support</li>
         </ul>
@@ -806,23 +793,17 @@
         <div><div class="plan-price">$299 <span>one-time</span></div><div class="plan-members">Up to 150 team members</div></div>
         <ul class="plan-features">
           <li>Everything in Team</li>
-          <li>Up to 150 members across projects</li>
+          <li>Up to 150 members per project</li>
           <li>Department-wide deployment ready</li>
           <li>PM &amp; member roles with full access control</li>
           <li>Date change requests &amp; approval workflows</li>
           <li>PM-to-member messaging via task notes</li>
-          <li>Project log &amp; full audit trail</li>
+          <li>Project log and audit history</li>
           <li>Future feature updates included</li>
           <li>Priority support</li>
         </ul>
         <a href="https://buy.stripe.com/8x200jbTW9jk8Mz5FPe3e02" class="plan-cta outline" data-tier="Business" data-price="299">Buy Business · $299</a>
       </div>
-    </div>
-    <div class="pricing-compact">
-      <div class="pc-row"><div class="pc-info"><strong>Solo</strong><span>Up to 5 people</span></div><div class="pc-price">$49</div></div>
-      <div class="pc-row featured"><div class="pc-info"><strong>Team</strong><span>Up to 20 · most popular</span></div><div class="pc-price">$149</div></div>
-      <div class="pc-row"><div class="pc-info"><strong>Business</strong><span>Up to 150 people</span></div><div class="pc-price">$299</div></div>
-      <p class="pc-foot">Pay once. Solo keeps the feature set you bought, with bug and security fixes. Team and Business also include later features. Choose your plan on a Mac to check out.</p>
     </div>
     <p class="scale-line"><span class="scale-kicker">For scale</span><span class="scale-facts"><span>OmniPlan 4 <b>$199.99</b> once, or a year.</span><span>Merlin Project <b>$229.99</b> a year.</span></span><a href="/omniplan-alternative">Compare them</a></p>
     <div class="refund-note">
@@ -858,11 +839,11 @@
       <div class="section-label">FAQ</div>
       <h2 class="section-title">Common questions</h2>
       <div class="faq-list">
-        <div class="faq-item"><div class="faq-q">Does it really work without the internet?</div><div class="faq-a">Yes. Once GanttOWN is installed, you can open, edit, and save a project with no connection. The plan is a .gantt file on your Mac. There is no cloud account for the project itself.</div></div>
-        <div class="faq-item"><div class="faq-q">Does GanttOWN ever need an online connection?</div><div class="faq-a">Only to activate or deactivate a license, and to check for updates. Day-to-day planning stays on your machine. You will want a connection the first time you set up a license or move it to another Mac.</div></div>
+        <div class="faq-item"><div class="faq-q">Does it really work without the internet?</div><div class="faq-a">Yes. Once GanttOWN is activated, you can open, edit, and save a project with no connection. The plan is a .gantt file on your Mac. There is no cloud account for the project itself.</div></div>
+        <div class="faq-item"><div class="faq-q">Does GanttOWN ever need an online connection?</div><div class="faq-a">You need internet access to activate or deactivate a license. GanttOWN also checks your license and looks for updates when online. Once activated, you can plan offline.</div></div>
         <div class="faq-item"><div class="faq-q">What does "one-time purchase" mean exactly?</div><div class="faq-a">You pay once. There is no monthly fee and no renewal. Solo keeps bug and security fixes for the version you bought. Team and Business also include later features.</div></div>
         <div class="faq-item"><div class="faq-q">Can my team collaborate on the same file?</div><div class="faq-a">On Team and Business, save the .gantt file in a shared folder. While someone has it open, the next person can open it read-only. A password decides who can sign in. The password is a lock, not encryption, so keep a confidential file in a protected folder.</div></div>
-        <div class="faq-item"><div class="faq-q">What's the difference between the tiers?</div><div class="faq-a">Solo is $49 for up to 5 people, with one shared password and full edit access. Team is $149 for up to 20, and Business is $299 for up to 150. Team and Business add PM and member roles, separate passwords, inboxes, date-change approvals, a project log, and an audit trail.</div></div>
+        <div class="faq-item"><div class="faq-q">What's the difference between the tiers?</div><div class="faq-a">Solo is $49 for up to 5 people, with an optional shared password and full edit access. Team is $149 for up to 20, and Business is $299 for up to 150. Team and Business add PM and member roles, separate passwords, inboxes, date-change approvals, a project log, and an audit trail.</div></div>
         <div class="faq-item"><div class="faq-q">Mac or Windows?</div><div class="faq-a">Mac is ready today. GanttOWN needs macOS 13 or later, runs on Intel and Apple Silicon from one download, and is notarized by Apple. Windows is in progress. Leave your email on this page and we will send one note when it ships. A license key works on either platform.</div></div>
         <div class="faq-item"><div class="faq-q">Can I import my existing plans?</div><div class="faq-a">Yes. Import Excel (.xlsx and .xls), CSV, or a <a href="/import-microsoft-project-on-mac">Microsoft Project XML file</a>. That brings across phases, owners, progress, dependencies, and milestones. A .mpp file needs File → Save As → XML in Microsoft Project first. You can export Excel, a PDF report, or a PNG, and you can print from the app.</div></div>
         <div class="faq-item"><div class="faq-q">Does it support phases and dependencies?</div><div class="faq-a">Yes. Group tasks into phases that show their combined progress and collapse with one click. Link tasks with dependencies (with optional lag in working days) so late work pushes everything after it, and the critical path is highlighted automatically. Schedules can skip weekends and holidays.</div></div>
