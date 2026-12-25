@@ -1,0 +1,10 @@
+Task,Phase,Start,End,Assignee,Dependencies,Notes
+Strip out,,2027-01-04,2027-01-08,,,
+Demolition,Strip out,2027-01-04,2027-01-08,Demo crew,,
+Cabinet order,Strip out,2027-01-04,2027-01-08,Supplier,,Deliver cabinets to storage
+Fit out,,2027-01-11,2027-01-20,,,
+Rough-in,Fit out,2027-01-11,2027-01-13,Trades,Demolition,Confirm rough-in completion
+Cabinet fitting,Fit out,2027-01-14,2027-01-18,Installer,Cabinet order; Rough-in,Confirm delivery and rough-in
+Finishes,Fit out,2027-01-19,2027-01-20,Installer,Cabinet fitting,Complete trim and touch-ups
+Closeout,,2027-01-21,2027-01-21,,,
+Handover,Closeout,2027-01-21,2027-01-21,Manager,Finishes,Walk through with owner
