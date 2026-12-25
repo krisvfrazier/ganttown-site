@@ -1,0 +1,12 @@
+Task,Phase,Start,End,Assignee,Dependencies,Notes
+Preparation,,2027-01-04,2027-01-18,,,
+Brief,Preparation,2027-01-04,2027-01-06,Product,,
+Store setup,Preparation,2027-01-07,2027-01-18,Commerce,Brief,
+Production,,2027-01-07,2027-01-21,,,
+Prototype,Production,2027-01-07,2027-01-14,Designer,Brief,
+Photography,Production,2027-01-15,2027-01-18,Studio,Prototype,
+Listing,Production,2027-01-19,2027-01-21,Editor,Photography,
+Launch,,2027-01-22,2027-01-27,,,
+Test order,Launch,2027-01-22,2027-01-25,Commerce,Store setup; Listing,
+Sign-off,Launch,2027-01-26,2027-01-26,Owner,Test order,
+Go live,Launch,2027-01-27,2027-01-27,Marketing,Sign-off,

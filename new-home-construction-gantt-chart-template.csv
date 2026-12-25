@@ -1,0 +1,12 @@
+Task,Phase,Start,End,Assignee,Dependencies,Notes
+Site prep,,2027-01-04,2027-03-09,,,
+Foundation,Site prep,2027-01-04,2027-01-29,Builder,,
+Window order,Site prep,2027-01-04,2027-03-09,Supplier,,
+Enclosure,,2027-02-01,2027-04-20,,,
+Framing,Enclosure,2027-02-01,2027-03-05,Carpenters,Foundation,
+Dry-in,Enclosure,2027-03-10,2027-03-23,Roofers,Window order; Framing,
+Rough trades,Enclosure,2027-03-24,2027-04-20,Trades,Dry-in,
+Completion,,2027-04-21,2027-06-16,,,
+Inspections,Completion,2027-04-21,2027-04-27,Inspector,Rough trades,
+Interiors,Completion,2027-04-28,2027-06-15,Finish crew,Inspections,
+Move-in,Completion,2027-06-16,2027-06-16,Owner,Interiors,

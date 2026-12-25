@@ -1,0 +1,12 @@
+Task,Phase,Start,End,Assignee,Dependencies,Notes
+Preparation,,2027-01-04,2027-01-12,,,
+Clear rooms,Preparation,2027-01-04,2027-01-05,Movers,,
+Floor order,Preparation,2027-01-04,2027-01-12,Supplier,,
+Flooring,,2027-01-06,2027-01-21,,,
+Repairs,Flooring,2027-01-06,2027-01-11,Carpenter,Clear rooms,
+Installation,Flooring,2027-01-13,2027-01-18,Installer,Floor order; Repairs,
+Curing,Flooring,2027-01-19,2027-01-21,Installer,Installation,
+Return,,2027-01-22,2027-01-27,,,
+Baseboards,Return,2027-01-22,2027-01-25,Carpenter,Curing,
+Cleanup,Return,2027-01-26,2027-01-26,Cleaner,Baseboards,
+Move back,Return,2027-01-27,2027-01-27,Movers,Cleanup,

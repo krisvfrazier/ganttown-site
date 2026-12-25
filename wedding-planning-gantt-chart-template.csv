@@ -1,0 +1,12 @@
+Task,Phase,Start,End,Assignee,Dependencies,Notes
+Guest planning,,2027-01-04,2027-01-15,,,
+Guest list,Guest planning,2027-01-04,2027-01-08,Couple,,
+Addresses,Guest planning,2027-01-04,2027-01-15,Planner,,
+Invitations,,2027-01-11,2027-01-25,,,
+Proof,Invitations,2027-01-11,2027-01-14,Designer,Guest list,
+Printing,Invitations,2027-01-18,2027-01-22,Printer,Addresses; Proof,
+Mailing,Invitations,2027-01-25,2027-01-25,Planner,Printing,
+Replies,,2027-01-26,2027-03-01,,,
+RSVP window,Replies,2027-01-26,2027-02-22,Guests,Mailing,
+Follow-up,Replies,2027-02-23,2027-02-26,Couple,RSVP window,
+Final count,Replies,2027-03-01,2027-03-01,Planner,Follow-up,
