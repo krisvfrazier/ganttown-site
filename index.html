@@ -714,6 +714,221 @@
       *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
       .plan-card:hover,.btn-primary:hover,.fh-card:hover{transform:none}
     }
+    #templates{background:radial-gradient(ellipse at 75% 40%,#26235688,transparent 58%),#0d1426;border-block:1px solid #283250;overflow:hidden}
+    .shelfWrap{display:grid;grid-template-columns: .93fr 1.07fr;align-items:center;gap:7%;width:min(1090px,88%);margin:auto;padding:84px 0 66px}
+    .shelfCopy .section-label,.shelfCopy .section-title{text-align:left}
+    .shelfCopy .section-title{margin:0 0 18px;max-width:16ch}
+    .shelfCopy h2 span{display:block;color:#b4a5ff}
+    .shelfCopy p{color:#bfcae4;line-height:1.68;font-size:17px;max-width:43ch;margin-bottom:26px}
+    .shelfCopy .btn-primary{display:inline-flex;align-items:center;justify-content:center}
+    .shelfCopy small{display:block;font-size:13px;color:#b1bed7;margin-top:15px}
+    .shelfDeck{--tone:#a999ff;min-width:0;position:relative;padding:16px}
+    .shelfDeck:before{content:"";position:absolute;inset:-12% -26%;pointer-events:none;background:radial-gradient(circle,#949ade66 1px,transparent 1.4px) 0 0/19px 19px;mask-image:radial-gradient(ellipse,#000 32%,transparent 70%)}
+    .shelfStack{position:relative;isolation:isolate;touch-action:pan-y pinch-zoom}
+    .shelfStack:before,.shelfStack:after{content:"";position:absolute;inset:0;border-radius:20px;border:1px solid #6355bd;background:linear-gradient(135deg,#493789,#1a2340);transform:rotate(-6deg) translate(-5px,-5px);z-index:-2;transition:transform .45s}
+    .shelfStack:after{background:linear-gradient(140deg,#1e425c,#182841);border-color:#3b7b95;transform:rotate(5deg) translate(6px,0);z-index:-1}
+    .shelfPlan[hidden],.shelfControls[hidden]{display:none}
+    .shelfPlan{display:flex;flex-direction:column;justify-content:space-between;gap:16px;border-radius:18px;border:1px solid #667398;background:linear-gradient(135deg,#1d2946,#10192d 80%);padding:24px;box-shadow:0 16px 35px #04091b88;text-decoration:none;color:white;min-height:356px}
+    .shelfPlan:hover{border-color:var(--tone)}
+    .shelfHead,.shelfFoot,.shelfControls,.shelfDots{display:flex;align-items:center;gap:14px}
+    .shelfHead svg{width:50px;height:50px;flex:none;padding:8px;color:var(--tone);border:1px solid #ffffff24;background:#ffffff0b;border-radius:13px}
+    .shelfHead small,.shelfFoot small{color:#b8c6df;font-size:13px}
+    .shelfHead strong{display:block;font-size:clamp(18px,2vw,23px);line-height:1.2;letter-spacing:-.035em;margin-top:4px}
+    .shelfChart{display:grid;align-content:space-evenly;height:190px}
+    .shelfLine{display:grid;grid-template-columns:32% 1fr;color:#d3dcf1;font-size:12px;line-height:1.25;align-items:center;height:100%}
+    .shelfLine i{position:relative;height:100%;display:flex;align-items:center;background:linear-gradient(90deg,#8c9fc333 1px,transparent 1px) 0 0/20% 100%;border-right:1px solid #8c9fc333}
+    .shelfLine b{position:absolute;height:11px;min-width:4px;border-radius:4px;background:var(--tone);transform-origin:left;box-shadow:inset 0 1px #ffffff50}
+    .shelfLine:nth-child(2) b{background:#58d7c1}.shelfLine:last-child b{background:#ffbf66}
+    .shelfFoot{padding-top:14px;border-top:1px solid #364563;justify-content:space-between;font-size:14px;font-weight:700;color:var(--tone)}
+    .shelfFoot small{font-weight:500}
+    .shelfControls{justify-content:center;margin-top:38px;position:relative;gap:18px}
+    .shelfControls button{display:grid;place-items:center;cursor:pointer;background:#18233a;border:1px solid #475470;border-radius:50%;width:44px;height:44px;font:22px/1 system-ui;color:white}
+    .shelfControls button:hover{border-color:var(--tone);background:#293554}
+    .shelfDots{gap:6px}.shelfDots i{height:6px;width:6px;background:#515d7e;border-radius:5px}
+    .shelfDots .active{width:20px;background:var(--tone)}
+    .shelfCount{font-size:12px;color:#c7d1e7;font-variant-numeric:tabular-nums}
+    @media(prefers-reduced-motion:no-preference){
+      .shelfReady .shelfPlan{animation:shelfFlip .4s ease-out both}
+      .shelfReady .shelfLine b{animation:shelfBuild .52s cubic-bezier(.22,.9,.3,1) backwards}
+      .shelfDots i{transition:width .3s}
+      .shelfStack:hover:before{transform:rotate(-8deg) translate(-8px,-6px)}
+      .shelfStack:hover:after{transform:rotate(7deg) translate(9px,1px)}
+      @keyframes shelfFlip{from{opacity:.4;transform:translateX(clamp(-3%,var(--slide),3%)) rotate(1deg)}to{opacity:1;transform:none}}
+      @keyframes shelfBuild{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+    }
+    @media(max-width:970px){
+      .shelfWrap{grid-template-columns:minmax(0,1fr);gap:40px;max-width:540px;padding:56px 0 36px}
+      .shelfCopy,.shelfCopy .section-title,.shelfCopy .section-label{text-align:center}
+      .shelfCopy p,.shelfCopy .section-title{margin-inline:auto}
+    }
+    @media(max-width:560px){
+      .shelfCopy{min-width:0}.shelfWrap{width:90%}.shelfDeck{padding:6px}
+      .shelfPlan{padding:15px;gap:10px;min-height:320px}
+      .shelfLine{grid-template-columns:40% 1fr;font-size:11px}.shelfHead{gap:9px;min-height:60px}
+      .shelfHead svg{width:40px;height:40px;padding:6px}
+      .shelfFoot,.shelfHead small,.shelfFoot small{font-size:11px}
+      .shelfCopy p{font-size:16px}.shelfCopy small{font-size:12px}
+      .shelfHead strong{font-size:16px}.shelfControls{gap:12px}
+    }
+
+    .hero.cinema{position:relative;isolation:isolate;overflow:hidden;text-align:left;background:#0a0f1e;padding:66px 0 0}
+    .cinema .stage{max-width:1200px;width:88%;margin:auto;position:relative;display:flex;align-items:center;min-height:clamp(555px,47vw,675px);padding:55px 0 70px}
+    .cinema .titleBlock{position:relative;width:43%;z-index:1;pointer-events:none}
+    .cinema .titleBlock a{pointer-events:auto}
+    .cinema h1{font-size:clamp(52px,6.35vw,87px);letter-spacing:-.068em;line-height:1.025;margin:0 0 24px;color:#f8faff}
+    .cinema h1 span{display:block;background-image:linear-gradient(112deg,#99adff 5%,#c698ff 65%,#e1ccff)}
+    .cinema .lead{font-size:clamp(17px,1.52vw,21px);line-height:1.5;max-width:32ch;color:#c0cce4;letter-spacing:-.02em;text-wrap:pretty}
+    .cinema .offer{display:flex;align-items:center;gap:18px;margin-top:29px;flex-wrap:wrap}
+    .cinema .offer .btn-primary{padding:14px 23px;font-size:15px;border-radius:13px;box-shadow:0 8px 36px #5641cc42,inset 0 1px #ffffff4a}
+    .cinema .offer span{color:#b7c4df;font-size:14px}
+    .cinema .projection{position:absolute;left:36%;width:68%;aspect-ratio:4/3;pointer-events:none;isolation:isolate}
+    .cinema .projection>svg{display:block;width:100%;height:100%;overflow:visible;font-family:Inter,-apple-system,sans-serif}
+    .projection .ink{font-weight:650;paint-order:stroke;stroke:#11153540;stroke-width:1.6px;fill:white;letter-spacing:-.025em}
+    .cinema .transport{position:absolute;bottom:6%;right:0;width:44px;height:44px;border-radius:50%;border:1px solid #a8beff38;cursor:pointer;display:grid;place-items:center;background:#17213c55;color:#b6c5e5;z-index:2}
+    .cinema .transport:hover{background:#2d395ccc;color:white}
+    .cinema .transport[hidden]{display:none}
+    .transport svg{width:18px;height:18px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+    .screenshots{background:#0a0f1e}
+    .liveTour{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px;gap:10px}
+    .liveTour h2{font-size:clamp(22px,3vw,32px);letter-spacing:-.04em}
+    @media(max-width:970px){
+      .cinema .stage{flex-direction:column;min-height:0;padding:52px 0 12px;width:94%;text-align:center}
+      .cinema .titleBlock{width:100%}
+      .cinema h1{font-size:clamp(43px,7.4vw,68px);margin-bottom:16px}
+      .cinema h1 span{display:inline}
+      .cinema .lead{margin:auto;max-width:38ch}
+      .cinema .offer{justify-content:center;margin-top:21px}
+      .cinema .projection{position:relative;left:0;width:min(100%,680px);margin:4px auto 0}
+      .cinema .transport{right:2%;bottom:7%}
+    }
+    @media(max-width:580px){
+      .cinema .stage{padding-top:35px;padding-bottom:32px}
+      .cinema h1{font-size:clamp(45px,12.5vw,65px)}
+      .cinema h1 span{display:block}
+      .cinema .lead{font-size:16px;max-width:31ch;text-wrap:balance}
+      .cinema .offer{gap:12px}.cinema .offer .btn-primary{padding:12px 15px;font-size:14px}.cinema .offer span{font-size:12px}
+      .cinema .projection{width:108%;margin:20px -4% 0}
+      .cinema .transport{bottom:4%;width:40px;height:40px}
+      .liveTour #tourStart{padding:9px 12px;font-size:13px}
+    }
+    .cinema .tierNote{margin-top:13px;color:#c2cce6;font-size:14px}
+    .tierNote strong{color:#cbbfff;font-weight:600}
+    .handoff{pointer-events:none;inset:0 0 0 45%;display:grid;place-items:center;position:absolute;perspective:1200px;opacity:0}
+    .change{width:min(93%,476px);padding:22px;border-radius:24px;background:linear-gradient(135deg,#303858,#171f39 65%,#132638) padding-box,linear-gradient(135deg,#b4a5ff,#3f5075 55%,#60979d) border-box;border:1px solid transparent;box-shadow:0 32px 82px #0206199c,0 0 85px #6b54e536;text-align:left;color:#f2f5ff}
+    .change header,.taskTitle,.datePair,.decision{display:flex;align-items:center;gap:12px}
+    .change header{margin:0 0 17px}
+    .change header small,.change header strong{display:block;line-height:1.35}
+    .change header small{color:#c8cff0;font-size:13px}
+    .change header strong{font-size:21px;letter-spacing:-.035em}
+    .portrait{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;color:#182453;background:linear-gradient(135deg,#afffee,#5fdac6);box-shadow:inset 0 1px #fff9;font-weight:750;font-size:20px}
+    .reviewing .portrait{background:linear-gradient(135deg,#f1caff,#ae9bff)}
+    .request{padding:17px 18px;background:#0e1930dd;border:1px solid #49577e;border-radius:15px}
+    .taskTitle{gap:9px;font-size:17px;font-weight:650}
+    .taskTitle i{width:11px;height:11px;border-radius:3px;background:#ac8aff;box-shadow:0 0 12px #b193ff70}
+    .taskTitle span{margin-left:auto;font-size:13px;color:#b5c4dd;font-weight:400}
+    .datePair{justify-content:space-between;margin:14px 0;padding:12px 0;border-block:1px solid #334264;color:#b4c4e0;font-size:12px}
+    .datePair b{display:block;font-size:17px;font-weight:600;color:#eef2ff}
+    .datePair div:last-child b{color:#ffd5a0}.accepted .datePair div:last-child b{color:#80ebcd}
+    .datePair svg{width:23px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+    .words,.response p{font-size:16px;line-height:1.5;letter-spacing:-.01em}
+    .words{min-height:48px}.words strong,.response strong{margin-right:9px;color:#7fe3d4}
+    .response{display:grid;grid-template-rows:0fr}.response>div{overflow:hidden}
+    .response p{margin:14px 0 0;background:#282849;border-radius:12px;border:1px solid #594e89;padding:10px 14px}
+    .response strong{color:#c7b7ff}.words i,.response i{display:inline-block;height:1em;vertical-align:-.12em;width:2px;background:#bbb4ff;margin-left:2px}
+    .decision{margin-top:16px;justify-content:space-between;color:#bac9e3;font-size:13px}
+    .decision b{padding:9px 15px;background:linear-gradient(115deg,#654ae0,#7655df);color:white;border-radius:10px;box-shadow:inset 0 1px #ffffff40;font-weight:650}
+    .reviewing .decision b{background:#16504a;color:#adffde}
+    .accepted .decision b{background:#7ee6c8;color:#123432;box-shadow:0 0 22px #60dfbb44}
+    .cinema .transport{bottom:2%}
+    @media(max-width:970px){
+      .cinema .stage{padding-bottom:52px}
+      .cinema .projection{margin:0;min-height:460px;display:flex;align-items:center}
+      .cinema .projection>svg{height:auto}
+      .handoff{inset:auto 0 52px;height:max(460px,min(70.5vw,510px))}
+      .cinema .transport{bottom:8px}
+      .cinema .tierNote{font-size:13px;margin-top:10px}
+    }
+    @media(max-width:580px){
+      .cinema .projection{min-height:400px}.handoff{height:400px}
+      .change{padding:15px;width:98%;border-radius:19px}
+      .change header{margin-bottom:12px;gap:10px}.change header strong{font-size:18px}.change header small{font-size:12px}
+      .portrait{width:38px;height:38px;font-size:16px}
+      .request{padding:12px 14px}.taskTitle{font-size:16px}.taskTitle span{font-size:12px}
+      .datePair{margin:10px 0;padding:9px 0;gap:4px;font-size:11px}.datePair b{font-size:15px}
+      .words,.response p{font-size:14px}.words{min-height:42px}.response p{padding:8px 10px;margin-top:10px}
+      .decision{font-size:12px;margin-top:12px;gap:6px}.decision b{padding:8px 10px}
+    }
+    @media(max-width:365px){.change{padding:12px}.request{padding:10px}.decision{font-size:11px}.cinema .tierNote{font-size:12px}}
+
+    .cinema h1{margin-bottom:18px}
+    .cinema .storyLine{display:grid;align-items:center;margin-bottom:12px;font-size:clamp(19px,1.72vw,25px);line-height:1.28;font-weight:650;letter-spacing:-.034em;color:#e3e7ff}
+    .storyLine span{grid-area:1/1;text-wrap:balance;opacity:0;transform:translateY(6px);transition:opacity .25s ease,transform .35s ease}
+    .storyLine span:nth-child(2){color:#cbbdff}
+    .storyLine span:last-child{color:#91efd7}
+    .cinema:not(.showInbox):not(.showOwnership) .storyLine span:first-child,
+    .showInbox .storyLine span:nth-child(2),
+    .showOwnership .storyLine span:last-child{opacity:1;transform:none;transition:opacity .42s ease .2s,transform .5s ease .2s}
+    .cinema .tierNote{text-wrap:balance}
+    .cinema .lead{font-size:clamp(16px,1.25vw,19px);max-width:36ch}
+    .cinema .offer{margin-top:23px;gap:12px}
+    .cinema .offer .btn-primary{font-size:16px;padding:13px 23px}
+    .cinema .tierNote{font-size:13px;margin-top:13px}
+    .cinema .licenseFacts{display:flex;gap:6px 15px;flex-wrap:wrap;margin-top:17px;color:#d1daf0;font-size:13px;line-height:1.45}
+    .licenseFacts span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+    .licenseFacts span:before{content:"✓";font-weight:700;color:#62dcc2}
+    #pricing{padding-top:64px}
+    #pricing .section-title span{color:#b6a8ff}
+    #pricing .guarantee{margin:14px auto;max-width:690px}
+    .seeCost{display:flex;justify-content:center;margin:8px auto 30px}
+    .seeCost a{color:#c7bdff;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:5px;padding:6px}
+    .priceFacts{margin:0;padding:12px 0;border-block:1px solid #8b9ecc40;color:#bdc9e3;font-size:14px}
+    .priceFacts div{display:flex;justify-content:space-between;gap:6px}
+    .priceFacts div+div{margin-top:5px}
+    .priceFacts dd{color:#78e6c8;font-weight:650}
+    #pricing .plan-card{gap:16px}
+    #pricing .plan-price span{color:#94e9d4;font-size:16px;font-weight:600;letter-spacing:0}
+    #pricing .plan-price{line-height:1.2}
+    #pricing .plan-members{margin-top:7px;color:#e0e6fe}
+    #pricing .plan-members b{color:#fff}
+    #pricing .plan-desc{font-size:14px}
+    #pricing .plan-badge{background:#4d37b7;border:1px solid #9387f8;color:white;letter-spacing:.03em}
+    #savings{margin:32px auto 24px;scroll-margin-top:25px;padding:clamp(24px,3.2vw,40px);gap:5%;border-color:#545493}
+    #savings .fields{margin:18px 0 16px}
+    #savings .rangeLine{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-top:4px}
+    #savings .rangeLine b{color:#b9b4ff;font-variant-numeric:tabular-nums}
+    #savings input[type=range]{accent-color:#a99aff;width:100%;cursor:pointer;margin:8px 0 12px;display:block}
+    #savings .costResult{border:1px solid #56658c80;background:#0d152b99;padding:24px;border-radius:16px}
+    #savings .matched{font-size:14px;color:#99ecda;font-weight:600;margin-bottom:10px}
+    #savings small{font-size:13px;line-height:1.55}
+    #savings .meter{margin:8px 0 17px}
+    #savings .stepNote{margin:0;font-size:13px;line-height:1.5;color:#c4d1ed}
+    #savings .resultCaption{margin:16px 0 0}
+    #savings .costResult .split{font-size:14px;flex-wrap:wrap;gap:6px}
+    #savings .split b{font-variant-numeric:tabular-nums}
+    #savings .compareSummary{font-size:15px}
+    #savings .calcNote{font-size:13px;line-height:1.45;color:#b9c7e4;margin-top:16px}
+    @media(max-width:970px){
+      .cinema .licenseFacts{justify-content:center}
+      .cinema .lead{margin:auto}.cinema .stage{padding-top:34px}
+      .cinema .storyLine{margin-bottom:10px}
+      #pricing .pricing-mac-note{margin:14px auto 24px}
+    }
+    @media(max-width:760px){
+      #savings{gap:18px;padding:18px}
+      #savings .costResult{padding:16px}
+      #savings .fields{grid-template-columns:1fr}
+      #pricing{padding:44px 16px 36px}
+      #pricing .section-title span{display:block}
+    }
+    @media(max-width:580px){
+      .cinema .licenseFacts{font-size:12px;gap:5px 12px;margin-top:13px}
+      .cinema .tierNote{font-size:12px;margin-top:9px}
+      .cinema .storyLine{font-size:18px}
+      .cinema .lead{font-size:15px}
+      .cinema .offer{margin-top:17px}
+      .cinema .offer .btn-primary{font-size:15px;padding:12px 18px}
+    }
+
   </style>
 
 
@@ -728,6 +943,7 @@
     <div class="nav-right">
       <a href="#screenshots" class="nav-link">Explore the app</a>
       <a href="#features" class="nav-link">Features</a>
+      <a href="#templates" class="nav-link">Templates</a>
       <a href="#faq" class="nav-link">FAQ</a>
       <a href="/download" class="nav-link">Download</a>
       <a href="#pricing" class="nav-cta">View pricing →</a>
@@ -739,6 +955,7 @@
 
   <div class="mobile-menu" id="mobileMenu">
     <a href="#features" class="mobile-link">Features</a>
+      <a href="#templates" class="mobile-link">Templates</a>
     <a href="#screenshots" class="mobile-link">Explore the app</a>
     <a href="#pricing" class="mobile-link">Pricing</a>
     <a href="/what-is-a-gantt-chart" class="mobile-link">What Is a Gantt Chart?</a>
@@ -749,14 +966,285 @@
     <a href="#pricing" class="mobile-link mobile-cta">Get GanttOWN →</a>
   </div>
 
-  <section class="hero">
-    <h1>Gantt charts <span>for Mac.</span></h1>
-    <p class="lead">Link tasks, track progress and see what’s on the critical path.<br> Keep your project on your Mac and work offline after activation.</p>
-    <div class="actions"><a class="btn-primary" href="#pricing">Buy once from $49 →</a><button class="btn-secondary" id="tourStart" aria-haspopup="dialog" aria-controls="walk">Take a tour →</button></div>
-    <p class="compat">No subscription <b>·</b> macOS 13+ <b>·</b> Intel and Apple Silicon</p>
+  <section class="hero cinema" aria-labelledby="cinemaTitle">
+    <div class="stage">
+      <div class="titleBlock">
+        <h1 id="cinemaTitle">Gantt charts <span>for Mac.</span></h1>
+        <p class="storyLine"><span>Projects change. People matter.</span><span>Inboxes for when the reason matters.</span><span>One team. One license. One price.</span></p>
+        <p class="lead">When life happens, your schedule can adapt.</p>
+        <div class="offer"><a class="btn-primary" href="#pricing">Own GanttOWN from $49 →</a></div>
+        <div class="licenseFacts"><span>Pay once</span><span>No subscription</span><span>No per-user fees</span></div>
+        <p class="tierNote">Inboxes and approvals on <strong>Team &amp; Business</strong> from $149</p>
+      </div>
+      <figure class="projection" role="img" aria-label="Alex is out sick and asks to finish Design on Friday, March 5 instead of Wednesday, March 3. Maya approves the request and tells Alex to rest up. Build and Review shift, and launch moves from March 16 to March 18, one day before the March 19 deadline.">
+        <svg viewBox="0 0 800 600" aria-hidden="true" focusable="false" fill="none">
+          <defs>
+            <radialGradient id="spectral"><stop stop-color="#6341ec" stop-opacity=".48"/><stop offset="1" stop-color="#4528bf" stop-opacity="0"/></radialGradient>
+            <radialGradient id="ocean"><stop stop-color="#205bcf" stop-opacity=".35"/><stop offset="1" stop-color="#1160ef" stop-opacity="0"/></radialGradient>
+            <radialGradient id="emerald"><stop stop-color="#1df5c2" stop-opacity=".44"/><stop offset=".42" stop-color="#07caac" stop-opacity=".2"/><stop offset="1" stop-color="#00b69b" stop-opacity="0"/></radialGradient>
+            <radialGradient id="halo"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+            <mask id="gridFade" maskUnits="userSpaceOnUse" x="-420" y="-350" width="1650" height="1100"><ellipse cx="340" cy="212" rx="650" ry="440" fill="url(#halo)"/></mask>
+            <pattern id="plane" width="44" height="116" patternUnits="userSpaceOnUse" y="-58">
+              <path d="M0 116V0H44" stroke="#97afff" stroke-width="1.6" opacity=".32"/>
+              <path d="M0 58H44" stroke="#adc7ff" opacity=".08"/>
+              <circle r="2.2" fill="#adbcff" opacity=".55"/>
+            </pattern>
+            <linearGradient id="pearl" x2="0" y2="1"><stop stop-color="white" stop-opacity=".36"/><stop offset=".18" stop-color="white" stop-opacity=".06"/><stop offset=".65" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#050334" stop-opacity=".15"/></linearGradient>
+            <linearGradient id="goldEdge"><stop stop-color="#ff925d"/><stop offset="1" stop-color="#ffcc89"/></linearGradient>
+            <linearGradient id="finishGlass" x2=".8" y2="1"><stop stop-color="#d2fff3"/><stop offset=".45" stop-color="#50fbd5"/><stop offset="1" stop-color="#03bea1"/></linearGradient>
+            <filter id="softLight" x="-80%" y="-100%" width="260%" height="350%"><feGaussianBlur stdDeviation="13"/></filter>
+            <filter id="pinLight" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+          </defs>
+          <ellipse id="violetSky" cx="310" cy="198" rx="518" ry="305" fill="url(#spectral)"/>
+          <ellipse cx="495" cy="333" rx="445" ry="278" fill="url(#ocean)"/>
+          <ellipse id="finishAura" cx="585" cy="410" rx="310" ry="210" fill="url(#emerald)"/>
+          <g transform="matrix(1 -.165 -.38 1 146 160)">
+            <g id="field" mask="url(#gridFade)"><rect x="-420" y="-350" width="1650" height="1100" fill="url(#plane)"/></g>
+            <g id="goal">
+              <path d="M638 94V436" stroke="#ffd29b" stroke-dasharray="4 7" stroke-width="1.7" opacity=".8"/>
+              <path d="M638 92V65l24 6-24 8" fill="#ffbf78" stroke="#ffd697" stroke-width="2" stroke-linejoin="round"/>
+              <text x="625" y="82" fill="#ffdaac" text-anchor="end" font-size="17" font-weight="600">Due Mar 19</text>
+            </g>
+            <g id="connectors"></g>
+            <g id="glassTasks"></g>
+            <g id="milestone">
+              <circle id="wave" r="22" stroke="#71fadb" stroke-width="2"/>
+              <circle r="36" fill="#3afedd" opacity=".22" filter="url(#softLight)"/>
+              <path d="M-23 0 0 23 23 0V7L0 30-23 7Z" fill="#09766c"/>
+              <path id="jewel" d="M-21 -3 -3 -21Q0 -24 3 -21L21 -3Q24 0 21 3L3 21Q0 24-3 21L-21 3Q-24 0-21-3" stroke="#c8fff3" stroke-width="1.5" fill="url(#finishGlass)"/>
+              <path id="finishCheck" d="M-8 0 -2 6 9-7" stroke="#084c48" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+              <g transform="translate(-39 4)"><text id="finishText" text-anchor="end" font-size="23" fill="#d7fff6" font-weight="650">Launch · Mar 18</text></g>
+            </g>
+          </g>
+        </svg>
+      </figure>
+      <div class="handoff" aria-hidden="true">
+        <article class="change">
+          <header>
+            <div class="portrait">A</div>
+            <div><small>Alex · Team member</small><strong>Request date change</strong></div>
+          </header>
+          <div class="request">
+            <div class="taskTitle"><i></i>Design <span>Website launch</span></div>
+            <div class="datePair">
+              <div>Current finish<b>Wed, Mar 3</b></div>
+              <svg viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></svg>
+              <div>Requested finish<b>Fri, Mar 5</b></div>
+            </div>
+            <div class="words"><strong>Alex</strong><span></span><i></i></div>
+          </div>
+          <div class="response"><div><p><strong>Maya</strong><span></span><i></i></p></div></div>
+          <div class="decision"><span>Team &amp; Business</span><b>Submit request</b></div>
+        </article>
+      </div>
+      <button class="transport" type="button" hidden aria-label="Pause animation"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5v10m6-10v10"/></svg></button>
+    </div>
   </section>
+  <script>
+  (function(){
+    const section=document.querySelector('.cinema'), svg=section.querySelector('svg');
+    const find=id=>svg.querySelector('#'+id), controls=section.querySelector('.transport');
+    const make=(parent,type,attrs={})=>{
+      const el=document.createElementNS('http://www.w3.org/2000/svg',type);
+      for(const [key,value] of Object.entries(attrs))el.setAttribute(key,value);
+      parent.appendChild(el);return el;
+    };
+    const attr=(el,k,v)=>el.setAttribute(k,v);
+    const move=(el,x,y)=>attr(el,'transform','translate('+x+' '+y+')');
+    const alpha=(el,f)=>attr(el,'opacity',f);
+    const motion=window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    const saturate=f=>Math.min(1,Math.max(f,0)),smooth=f=>f*f*(3-2*f);
+    const screen=window.matchMedia?.('(max-width: 580px)');
+    const defs=svg.querySelector('defs');
+    const rows=[
+      ['Design',3,'#8051ef','#ba9bfd','#4e2cb4'],
+      ['Build',5,'#3754db','#849dff','#23389e'],
+      ['Review',3,'#17779d','#4edfd5','#115171']
+    ];
+    const tasks=rows.map(([label,days,lo,hi,depth],index)=>{
+      const gradient=make(defs,'linearGradient',{id:'prism'+index});
+      make(gradient,'stop',{'stop-color':lo});
+      make(gradient,'stop',{offset:1,'stop-color':hi});
+      const group=make(find('glassTasks'),'g');
+      const glow=make(group,'rect',{x:-2,y:8,width:days*44,height:42,rx:16,fill:lo,filter:'url(#softLight)'});
+      const blocks=Array.from({length:days},(_,i)=>{
+        const slab=make(group,'g');
+        const face={width:44.6,height:48,rx:8};
+        make(slab,'rect',{...face,y:-15,fill:depth});
+        make(slab,'rect',{...face,y:-24,fill:'url(#prism'+index+')'});
+        make(slab,'rect',{...face,y:-24,fill:'url(#pearl)',stroke:hi,'stroke-width':1});
+        return slab;
+      });
+      const face=make(group,'g');
+      const size={width:days*44,height:48,rx:10};
+      make(face,'rect',{...size,y:-15,fill:depth});
+      make(face,'rect',{...size,y:-24,fill:'url(#prism'+index+')'});
+      make(face,'rect',{...size,y:-24,fill:'url(#pearl)',stroke:hi,'stroke-width':1.5});
+      make(face,'path',{d:'M10 -23H'+(days*44-10),stroke:'#fff','stroke-opacity':.58});
+      for(let i=1;i<days;i++)make(face,'path',{d:'M'+i*44+' 25v7',stroke:'#fff',opacity:.18});
+      const name=make(group,'text',{class:'ink',transform:'matrix(1 0 .26 1 0 0)',x:days*22,y:7,'text-anchor':'middle','font-size':22});
+      name.textContent=label;
+      return {group,blocks,face,glow,name};
+    });
+    const wait=make(tasks[0].group,'g');
+    make(wait,'rect',{x:122,y:-15,width:98,height:48,rx:10,fill:'#99431c'});
+    make(wait,'rect',{x:122,y:-24,width:98,height:48,rx:10,fill:'url(#goldEdge)',stroke:'#ffe8c9','stroke-width':1.3});
+    make(wait,'rect',{x:122,y:-24,width:98,height:48,rx:10,fill:'url(#pearl)'});
+    make(wait,'path',{d:'M131 -24V24',stroke:'#824626','stroke-dasharray':'3 4'});
+    make(wait,'text',{x:174,y:7,transform:'matrix(1 0 .26 1 0 0)','text-anchor':'middle',fill:'#562504','font-weight':750,'font-size':23}).textContent='+2d';
+    const clip=make(defs,'clipPath',{id:'slipMask'});
+    const crop=make(clip,'rect',{x:120,y:-30,height:70});
+    attr(wait,'clip-path','url(#slipMask)');
+    const rim=make(tasks[0].group,'rect',{x:-5,y:-29,height:67,rx:14,stroke:'#ffc077','stroke-width':2.4});
+    const wires=tasks.map(()=>{
+      const group=make(find('connectors'),'g');
+      const path=make(group,'path',{stroke:'#aebdff','stroke-width':2.4,'stroke-linecap':'round',pathLength:1,'stroke-dasharray':1});
+      const arrow=make(group,'path',{d:'M-6 -7 0 0 6 -7',stroke:'#c5d4ff','stroke-width':2.7,'stroke-linejoin':'round','stroke-linecap':'round'});
+      const trail=make(group,'path',{stroke:'#fff3d1','stroke-width':4,'stroke-linecap':'round',pathLength:1,'stroke-dasharray':'.25 1.5'});
+      const ball=make(group,'g');
+      make(ball,'circle',{r:10,fill:'#ffb84a',filter:'url(#pinLight)'});
+      make(ball,'circle',{r:4.5,fill:'#fffcdb'});
+      return {path,arrow,ball,trail};
+    });
+    const finish=find('milestone'),label=find('finishText'),wave=find('wave'),aura=find('finishAura');
+    attr(label,'transform','matrix(1 0 .29 1 0 0)');
+    attr(find('goal').querySelector('text'),'transform','translate(625 82) skewX(16) translate(-625 -82)');
+    const sheet=section.querySelector('.handoff'),card=sheet.querySelector('.change');
+    const at=key=>card.querySelector(key);
+    const write=(target,phrase,ms,pace)=>{
+      const text=phrase.slice(0,Math.floor(Math.max(0,ms)/pace));
+      const span=at(target+' span');
+      if(span.textContent!==text)span.textContent=text;
+      at(target+' i').style.opacity=ms>=0&&ms<phrase.length*pace+280?1:0;
+    };
+    const content=(sel,value)=>{const el=at(sel);if(el.textContent!==value)el.textContent=value};
+    function requestScene(clock){
+      const step=(time,ms)=>smooth(saturate((clock-time)/ms));
+      const enter=step(2900,750),exit=step(13800,850),open=enter*(1-exit);
+      const out=step(8020,400),into=step(8420,480),turn=out-into;
+      const pm=clock>=inboxAt,yes=clock>=12350,submitted=clock>=7290;
+      const reply=step(9470,460),angle=screen?.matches?0:1;
+      sheet.style.opacity=open*(1-turn);
+      card.style.transform='translate3d('+((1-open)*-15+(pm?14:-14)*turn)+'%,'+((1-open)*-9)+'%,0) rotateY('+(angle*(-4+(pm?25:-25)*turn))+'deg) rotateZ('+(-angle*(1+5*(1-open)))+'deg) scale('+(1-.24*(1-open)-.08*turn)+')';
+      card.classList.toggle('reviewing',pm);
+      card.classList.toggle('accepted',yes);
+      content('.portrait',pm?'M':'A');
+      content('header small',pm?'Maya · Project manager':'Alex · Team member');
+      content('header strong',pm?'Inbox · Date request':'Request date change');
+      content('.decision b',yes?'✓ Approved':pm?'Approve':submitted?'Request sent':'Submit request');
+      at('.decision b').style.transform='scale('+(1-.09*Math.sin(Math.PI*saturate((clock-(pm?12180:7110))/360)))+')';
+      write('.words','I’m out sick. Could I finish Design on Friday?',clock-3940,49);
+      at('.response').style.gridTemplateRows=reply+'fr';
+      at('.response p').style.opacity=reply;
+      write('.response','Of course. Rest up, Alex.',clock-9930,57);
+      svg.style.transform='translateY('+(-5*open)+'%) scale('+(1-.07*open)+')';
+      alpha(find('glassTasks'),1-.84*open);
+      alpha(find('connectors'),1-.85*open);
+      return open;
+    }
+    const marginLabel=make(finish,'text',{transform:'matrix(1 0 .29 1 0 0)',x:-41,y:35,'text-anchor':'end',fill:'#7af5d4','font-weight':600,'font-size':19});
+    marginLabel.textContent='1 day to spare';
+    const inboxAt=8420,end=20150;
+    let clock=end,run=false,inView=true,last=0,raf;
+    function draw(){
+      // Keep the original baseline on screen while the request is pending.
+      const t=Math.min(clock,2850)+Math.max(0,clock-14400);
+      const open=requestScene(clock);
+      section.classList.toggle('showInbox',clock>=inboxAt&&clock<end);
+      section.classList.toggle('showOwnership',clock===end);
+      const fraction=(at,len)=>saturate((t-at)/len),ease=(at,len)=>smooth(fraction(at,len));
+      const danger=ease(2950,480)*(1-ease(5260,830)),arrival=ease(5600,660);
+      const expand=ease(3650,630);
+      const start=[0,132+88*ease(3870,670),352+88*ease(4440,680),506+88*ease(5010,700)];
+      alpha(find('field'),1-.65*danger);
+      alpha(find('violetSky'),.77-.52*danger);
+      alpha(aura,arrival*(.68+.32*(1-ease(6500,1800))));
+      tasks.forEach(({blocks,group,face,name,glow},i)=>{
+        const emphasis=i===0?danger:Math.sin(Math.PI*fraction(3610+i*565,900));
+        const lift=emphasis*7;
+        move(group,start[i],116*i-lift);
+        alpha(group,1-danger*(i===0?0:.41)*(1-emphasis));
+        const at=[0,320,825][i],join=at+blocks.length*102+440;
+        const fused=ease(join,255);
+        alpha(glow,ease(at+240,460)*(.52+.45*emphasis));
+        blocks.forEach((b,j)=>{
+          const p=fraction(100+at+j*102,555);
+          const impact=saturate(p/.74),bounce=p<.74?0:Math.sin((p-.74)/.26*Math.PI)*7;
+          const distance=-(1-impact*impact)*(95+19*j)-bounce;
+          const x=44*j+distance*.38;
+          attr(b,'transform','translate('+x+' '+distance+') rotate('+(-6*(1-impact))+' 22 0)');
+          alpha(b,smooth(saturate(p*2.6))*(1-fused));
+        });
+        alpha(face,fused);alpha(name,ease(join+50,340));
+      });
+      alpha(rim,danger);attr(rim,'width',142+88*expand);
+      attr(crop,'width',102*expand);alpha(wait,expand);
+      wires.forEach(({path,arrow,trail,ball},i)=>{
+        const from=start[i]+[132+88*expand,220,132][i]-8;
+        const to=start[i+1]+(i===2?0:18);
+        const y=i*116+4,by=y+116-34;
+        const elbow=Math.max(to,from+22);
+        const d='M'+from+' '+y+' H'+(elbow-11)+' q11 0 11 11 V'+(by-24)+' Q'+elbow+' '+(by-13)+' '+to+' '+(by-13)+' V'+by;
+        attr(path,'d',d);attr(trail,'d',d);
+        const built=ease(1600+i*260,530);
+        attr(path,'stroke-dashoffset',1-built);alpha(path,built*(1-.4*danger));
+        move(arrow,to,by);alpha(arrow,ease(2000+i*260,180));
+        const p=fraction(3820+i*565,715);
+        alpha(ball,Math.sin(Math.PI*p));alpha(trail,Math.sin(Math.PI*p));
+        attr(trail,'stroke-dashoffset',.25-p);
+        if(p>0&&p<1){
+          const point=path.getPointAtLength(p*path.getTotalLength());
+          move(ball,point.x,point.y);
+        }
+      });
+      move(finish,start[3],348);
+      alpha(finish,ease(1880,400)*(1-danger*.35)*(1-.9*open));
+      alpha(marginLabel,ease(5920,540));
+      const ripple=fraction(5600,1660);
+      attr(wave,'r',24+95*(1-(1-ripple)**2));alpha(wave,Math.sin(Math.PI*ripple)*.7);
+      attr(find('jewel'),'fill',arrival>.2?'url(#finishGlass)':'url(#goldEdge)');
+      attr(label,'fill',arrival>.2?'#adffe8':'#ffe6c6');
+      const text='Launch · Mar '+(start[3]<528?16:start[3]<572?17:18);
+      if(label.textContent!==text)label.textContent=text;
+      alpha(find('finishCheck'),arrival);
+      alpha(find('goal'),(.68+.32*arrival)*(1-.88*open));
+    }
+    function layout(){
+      const narrow=screen?.matches;
+      tasks.forEach(({name})=>attr(name,'font-size',narrow?26:22));
+      attr(label,'font-size',narrow?26:23);
+      attr(marginLabel,'font-size',narrow?24:19);
+      attr(find('goal').querySelector('text'),'font-size',narrow?23:17);
+      draw();
+    }
+    function icon(){
+      const done=clock===end;
+      attr(controls,'aria-label',run?'Pause animation':done?'Replay animation':'Play animation');
+      attr(controls.querySelector('path'),'d',run?'M7 5v10m6-10v10':done?'M4 9a6.5 6.5 0 1 1 1 5M4 4v5h5':'M6 4l9 6-9 6Z');
+    }
+    function tick(now){
+      if(last)clock=Math.min(end,clock+Math.min(80,now-last));
+      last=now;draw();
+      if(clock===end){run=false;icon();return}
+      raf=requestAnimationFrame(tick);
+    }
+    function sync(){
+      cancelAnimationFrame(raf);last=0;icon();
+      if(run&&inView&&!document.hidden)raf=requestAnimationFrame(tick);
+    }
+    function init(){run=!motion?.matches;clock=run?0:end;layout();sync()}
+    if(!window.requestAnimationFrame||!motion){layout();return}
+    controls.hidden=false;
+    controls.onclick=()=>{if(clock===end)clock=0;run=!run;sync()};
+    screen?.addEventListener('change',layout);motion.addEventListener('change',init);
+    document.addEventListener('visibilitychange',sync);
+    if(window.IntersectionObserver)new IntersectionObserver(([e])=>{inView=e.isIntersecting;sync()}).observe(section);
+    init();
+  })();
+  </script>
   <section class="screenshots" id="screenshots" aria-label="Explore the Mac app">
     <div class="screenshots-inner">
+      <div class="liveTour"><h2>Inside GanttOWN</h2><button class="btn-secondary" id="tourStart" aria-haspopup="dialog" aria-controls="walk">Take a tour →</button></div>
       <div class="ss-explorer">
         <div class="ss-list" id="ssList" role="tablist" aria-label="Feature areas"></div>
         <div class="ss-detail" id="ssDetail" role="tabpanel" aria-label="App preview">
@@ -1082,53 +1570,158 @@
     </div>
   </section>
 
+  <section id="templates" aria-labelledby="shelfTitle">
+   <div class="shelfWrap">
+    <div class="shelfCopy">
+      <div class="section-label">Free template library</div>
+      <h2 id="shelfTitle" class="section-title">Start with a plan <span>you can change.</span></h2>
+      <p>From a kitchen remodel to a product launch, try a real schedule in your browser. Set your dates, test a delay and take the result with you.</p>
+      <a class="btn-primary" href="/free-gantt-chart-templates">Explore all 7 templates →</a>
+      <small>Free PDF and CSV downloads · No signup</small>
+    </div>
+    <div class="shelfDeck" role="group" aria-label="Browse example schedules" aria-roledescription="carousel">
+      <div class="shelfStack" aria-live="polite" aria-atomic="true"><a class="shelfPlan" href="/construction-scheduling-software-for-mac" style="--tone:#a999ff">
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 4h32v12H4z M14 4v12M26 4v12M4 23h32v13H4z M4 27h32M16 27v9M24 27v9M9 23v-4h5v2M29 23v-4h4v4"/></svg>
+ <span><small>Construction · 12 workdays</small><strong>Kitchen remodel</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Demolition</span><i><b style="left:0.00%;width:25.00%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Cabinet order</span><i><b style="left:0.00%;width:41.67%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Rough-in</span><i><b style="left:25.00%;width:25.00%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Cabinet fitting</span><i><b style="left:50.00%;width:25.00%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>Finishes</span><i><b style="left:75.00%;width:16.67%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>Handover</span><i><b style="left:91.67%;width:8.33%;animation-delay:275ms"></b></i></span></span>
+ <span class="shelfFoot"><small>6 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+<a class="shelfPlan" href="/new-home-construction-gantt-chart-template" style="--tone:#69ddcb" hidden>
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M3 19 20 4l17 15M7 17v19h26V17M16 36V24h8v12M27 10V6h5v9M15 16h10"/></svg>
+ <span><small>Construction · 118 workdays</small><strong>New home construction</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Foundation</span><i><b style="left:0.00%;width:16.95%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Window order</span><i><b style="left:0.00%;width:39.83%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Framing</span><i><b style="left:16.95%;width:21.19%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Dry-in</span><i><b style="left:39.83%;width:8.47%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>Rough trades</span><i><b style="left:48.31%;width:16.95%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>Inspections</span><i><b style="left:65.25%;width:4.24%;animation-delay:275ms"></b></i></span><span class="shelfLine"><span>Interiors</span><i><b style="left:69.49%;width:29.66%;animation-delay:330ms"></b></i></span><span class="shelfLine"><span>Move-in</span><i><b style="left:99.15%;width:0.85%;animation-delay:385ms"></b></i></span></span>
+ <span class="shelfFoot"><small>8 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+<a class="shelfPlan" href="/software-development-gantt-chart-template" style="--tone:#79baff" hidden>
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 6h32v27H4zM4 13h32M9 9.5h1m4 0h1M15 19l-5 4 5 4m10-8 5 4-5 4M22 17l-4 12"/></svg>
+ <span><small>Business · 20 workdays</small><strong>Software development</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Scope</span><i><b style="left:0.00%;width:10.00%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Test fixtures</span><i><b style="left:10.00%;width:45.00%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Build</span><i><b style="left:10.00%;width:25.00%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Integration</span><i><b style="left:55.00%;width:10.00%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>QA pass</span><i><b style="left:65.00%;width:15.00%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>Fixes</span><i><b style="left:80.00%;width:10.00%;animation-delay:275ms"></b></i></span><span class="shelfLine"><span>Retest</span><i><b style="left:90.00%;width:5.00%;animation-delay:330ms"></b></i></span><span class="shelfLine"><span>Deploy</span><i><b style="left:95.00%;width:5.00%;animation-delay:385ms"></b></i></span></span>
+ <span class="shelfFoot"><small>8 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+<a class="shelfPlan" href="/product-launch-gantt-chart-template" style="--tone:#ffb375" hidden>
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M11 24C13 13 24 4 36 4 36 16 27 27 16 29z M14 16 7 17 3 24h8m13 2-1 7-7 4v-8M9 28l-5 6m8-3-4 5M28 15a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg>
+ <span><small>Business · 18 workdays</small><strong>Product launch</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Brief</span><i><b style="left:0.00%;width:16.67%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Store setup</span><i><b style="left:16.67%;width:44.44%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Prototype</span><i><b style="left:16.67%;width:33.33%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Photography</span><i><b style="left:50.00%;width:11.11%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>Listing</span><i><b style="left:61.11%;width:16.67%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>Test order</span><i><b style="left:77.78%;width:11.11%;animation-delay:275ms"></b></i></span><span class="shelfLine"><span>Sign-off</span><i><b style="left:88.89%;width:5.56%;animation-delay:330ms"></b></i></span><span class="shelfLine"><span>Go live</span><i><b style="left:94.44%;width:5.56%;animation-delay:385ms"></b></i></span></span>
+ <span class="shelfFoot"><small>8 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+<a class="shelfPlan" href="/marketing-campaign-gantt-chart-template" style="--tone:#f590c1" hidden>
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M4 16h9L29 7v24l-16-7H4zM13 16v8M7 24l3 10h6l-3-10M33 16l4-2m-4 6h5m-5 4 4 2"/></svg>
+ <span><small>Business · 14 workdays</small><strong>Marketing campaign</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Brief</span><i><b style="left:0.00%;width:14.29%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Audience</span><i><b style="left:0.00%;width:42.86%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Creative</span><i><b style="left:14.29%;width:28.57%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Review</span><i><b style="left:42.86%;width:14.29%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>Revisions</span><i><b style="left:57.14%;width:14.29%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>Email build</span><i><b style="left:71.43%;width:14.29%;animation-delay:275ms"></b></i></span><span class="shelfLine"><span>Link check</span><i><b style="left:85.71%;width:7.14%;animation-delay:330ms"></b></i></span><span class="shelfLine"><span>Send</span><i><b style="left:92.86%;width:7.14%;animation-delay:385ms"></b></i></span></span>
+ <span class="shelfFoot"><small>8 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+<a class="shelfPlan" href="/wedding-planning-gantt-chart-template" style="--tone:#eda6ff" hidden>
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M20 35 5 20C-3 9 12 0 20 12 28 0 43 9 35 20zM12 16h16l-8 10zM12 16l4-4h8l4 4"/></svg>
+ <span><small>Personal · 41 workdays</small><strong>Wedding planning</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Guest list</span><i><b style="left:0.00%;width:12.20%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Addresses</span><i><b style="left:0.00%;width:24.39%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Proof</span><i><b style="left:12.20%;width:9.76%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Printing</span><i><b style="left:24.39%;width:12.20%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>Mailing</span><i><b style="left:36.59%;width:2.44%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>RSVP window</span><i><b style="left:39.02%;width:48.78%;animation-delay:275ms"></b></i></span><span class="shelfLine"><span>Follow-up</span><i><b style="left:87.80%;width:9.76%;animation-delay:330ms"></b></i></span><span class="shelfLine"><span>Final count</span><i><b style="left:97.56%;width:2.44%;animation-delay:385ms"></b></i></span></span>
+ <span class="shelfFoot"><small>8 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+<a class="shelfPlan" href="/home-renovation-gantt-chart-template" style="--tone:#6ad6ee" hidden>
+ <span class="shelfHead"><svg aria-hidden="true" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 6h25v10H5zM30 10h5v10l-16 4v4m-3 0h6v9h-6zM10 6v5M15 6v3"/></svg>
+ <span><small>Construction · 18 workdays</small><strong>Home renovation</strong></span></span>
+ <span class="shelfChart" aria-hidden="true"><span class="shelfLine"><span>Clear rooms</span><i><b style="left:0.00%;width:11.11%;animation-delay:0ms"></b></i></span><span class="shelfLine"><span>Floor order</span><i><b style="left:0.00%;width:38.89%;animation-delay:55ms"></b></i></span><span class="shelfLine"><span>Repairs</span><i><b style="left:11.11%;width:22.22%;animation-delay:110ms"></b></i></span><span class="shelfLine"><span>Installation</span><i><b style="left:38.89%;width:22.22%;animation-delay:165ms"></b></i></span><span class="shelfLine"><span>Curing</span><i><b style="left:61.11%;width:16.67%;animation-delay:220ms"></b></i></span><span class="shelfLine"><span>Baseboards</span><i><b style="left:77.78%;width:11.11%;animation-delay:275ms"></b></i></span><span class="shelfLine"><span>Cleanup</span><i><b style="left:88.89%;width:5.56%;animation-delay:330ms"></b></i></span><span class="shelfLine"><span>Move back</span><i><b style="left:94.44%;width:5.56%;animation-delay:385ms"></b></i></span></span>
+ <span class="shelfFoot"><small>8 tasks · 3 phases</small><span>Try this plan ↗</span></span></a>
+</div>
+      <div class="shelfControls" hidden>
+       <button type="button" aria-label="Previous template">←</button>
+       <span class="shelfDots" aria-hidden="true"></span>
+       <span class="shelfCount">01 / 07</span>
+       <button type="button" aria-label="Next template">→</button>
+      </div>
+    </div>
+   </div>
+  </section>
+  <script>
+  (function(){
+    const deck=document.querySelector('.shelfDeck'), stack=deck.querySelector('.shelfStack');
+    const cards=Array.from(stack.children), controls=deck.querySelector('.shelfControls');
+    const dots=controls.querySelector('.shelfDots'), count=controls.querySelector('.shelfCount');
+    let current=0,origin=null,swiped=false;
+    cards.forEach(()=>dots.append(document.createElement('i')));
+    function show(step){
+      const next=(current+step+cards.length)%cards.length;
+      const focused=cards[current]===document.activeElement;
+      cards[current].hidden=true;
+      current=next;
+      deck.style.setProperty('--tone',cards[current].style.getPropertyValue('--tone'));
+      deck.style.setProperty('--slide',step<0?'-24px':'24px');
+      cards[current].hidden=false;
+      if(focused)cards[current].focus({preventScroll:true});
+      Array.from(dots.children).forEach((item,i)=>item.classList.toggle('active',i===current));
+      count.textContent=String(current+1).padStart(2,'0')+' / '+String(cards.length).padStart(2,'0');
+    }
+    controls.hidden=false;
+    controls.firstElementChild.onclick=()=>show(-1);
+    controls.lastElementChild.onclick=()=>show(1);
+    deck.addEventListener('keydown',e=>{
+      if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(e.key==='ArrowLeft'?-1:1)}
+    });
+    stack.addEventListener('pointerdown',e=>{swiped=false;origin=e.pointerType==='touch'?e:null});
+    stack.addEventListener('pointercancel',()=>origin=null);
+    stack.addEventListener('pointerup',e=>{
+      if(!origin)return;
+      const dx=e.clientX-origin.clientX,dy=e.clientY-origin.clientY;origin=null;
+      if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5){swiped=true;show(dx<0?1:-1)}
+    });
+    stack.addEventListener('click',e=>{if(swiped&&e.detail){e.preventDefault();swiped=false}},true);
+    show(0);
+    if('IntersectionObserver' in window){
+      const observer=new IntersectionObserver(entries=>{
+        if(entries.some(e=>e.isIntersecting)){deck.classList.add('shelfReady');observer.disconnect()}
+      },{threshold:.24});
+      observer.observe(deck);
+    }else deck.classList.add('shelfReady');
+  })();
+  </script>
+
   <section class="pricing" id="pricing">
     <div class="pricing-inner">
     <div class="section-label">Pricing</div>
-    <h2 class="section-title">Choose your Mac license.</h2>
-    <p class="guarantee">One payment per license. Every plan includes a 14-day refund window.</p><p class="pricing-mac-note">Buy here and install on your Mac later. Use an email you can access on your Mac. You’ll need macOS 13 or later and an internet connection for activation.</p>
+    <h2 class="section-title">Your team grows. <span>Your bill doesn’t.</span></h2>
+    <p class="guarantee">Add members up to your license limit at no extra charge. Every plan includes a 14-day refund window.</p>
+    <div class="seeCost"><a href="#savings">Compare your team’s cost over time ↓</a></div><p class="pricing-mac-note">Buy here and install on your Mac later. Use an email you can access on your Mac. You’ll need macOS 13 or later and an internet connection for activation.</p>
     <div class="pricing-grid">
       <div class="plan-card">
         <div><div class="plan-name">Solo</div><div class="plan-desc">Everyone edits directly.</div></div>
-        <div><div class="plan-price">$49 <span>one-time</span></div><div class="plan-members">Up to 5 team members</div></div>
+        <div><div class="plan-price">$49 <span>once</span></div><div class="plan-members">Includes up to <b>5 members</b></div></div>
+        <dl class="priceFacts"><div><dt>Monthly fees</dt><dd>$0</dd></div><div><dt>Annual renewals</dt><dd>$0</dd></div></dl>
         <ul class="plan-features"><li>Drag, drop and link tasks</li><li>Export PDF and Excel reports</li><li>Bug and security fixes for this version</li></ul>
         <a href="https://buy.stripe.com/6oUcN51figLM6Er7NXe3e00" class="plan-cta outline" data-tier="Solo" data-price="49">Buy Solo · $49</a>
       </div>
-      <div class="plan-card featured">
+      <div class="plan-card featured"><span class="plan-badge">Includes date approvals</span>
 
-        <div><div class="plan-name">Team</div><div class="plan-desc">Managers approve date changes.</div></div>
-        <div><div class="plan-price">$149 <span>one-time</span></div><div class="plan-members">Up to 20 team members</div></div>
+        <div><div class="plan-name">Team</div><div class="plan-desc">Coordinate work with approvals.</div></div>
+        <div><div class="plan-price">$149 <span>once</span></div><div class="plan-members">Includes up to <b>20 members</b></div></div>
+        <dl class="priceFacts"><div><dt>Monthly fees</dt><dd>$0</dd></div><div><dt>Annual renewals</dt><dd>$0</dd></div></dl>
         <ul class="plan-features"><li>All Solo scheduling tools</li><li>Roles, inboxes and audit history</li><li>Future features and priority support</li></ul>
         <a href="https://buy.stripe.com/cNiaEXbTWano5An7NXe3e01" class="plan-cta" data-tier="Team" data-price="149">Buy Team · $149</a>
       </div>
       <div class="plan-card">
         <div><div class="plan-name">Business</div><div class="plan-desc">Coordinate larger project teams.</div></div>
-        <div><div class="plan-price">$299 <span>one-time</span></div><div class="plan-members">Up to 150 team members</div></div>
+        <div><div class="plan-price">$299 <span>once</span></div><div class="plan-members">Includes up to <b>150 members</b></div></div>
+        <dl class="priceFacts"><div><dt>Monthly fees</dt><dd>$0</dd></div><div><dt>Annual renewals</dt><dd>$0</dd></div></dl>
         <ul class="plan-features"><li>All Team features</li><li>Roles and approvals for up to 150</li><li>Future features and priority support</li></ul>
         <a href="https://buy.stripe.com/8x200jbTW9jk8Mz5FPe3e02" class="plan-cta outline" data-tier="Business" data-price="299">Buy Business · $299</a>
       </div>
     </div>
-    <p class="feature-more"><a href="/gantt-chart-software-without-subscription">Compare one-time licenses and see which updates are included</a></p>
-    <p class="feature-more">Already have a license? <a href="/download">Get the Mac installer</a></p>
     <section class="cost" id="savings" aria-labelledby="calcTitle">
       <div>
-        <div class="section-label">Cost comparison</div>
-        <h2 id="calcTitle">What could you save?</h2>
-        <p>Compare a one-time license with your total monthly subscription cost.</p>
+        <div class="section-label">Savings calculator</div>
+        <h2 id="calcTitle">What would your team pay?</h2>
+        <p class="compareSummary">Compare one license with a subscription for your team.</p>
         <div class="fields">
-          <label>Mac license<select id="tierCost"><option value="49">Solo · $49</option><option value="149">Team · $149</option><option value="299">Business · $299</option></select></label>
+          <label>Subscription rate<select id="costBasis"><option value="person">Per person</option><option value="total">Whole team</option></select></label>
           <label>Monthly cost (USD)<input type="number" min="0" max="1000000" step="0.01" inputmode="decimal" id="monthly" value="15"></label>
         </div>
-        <label class="split" for="horizon">Time period <b id="years"></b></label>
+        <label class="rangeLine" for="people">Team size <b id="peopleCount">1 member</b></label>
+        <input type="range" min="1" max="150" value="1" id="people">
+        <label class="rangeLine" for="horizon">Time period <b id="years"></b></label>
         <input id="horizon" type="range" min="1" max="5" value="3">
+        <label><input type="checkbox" id="needApproval"> Include date approvals</label>
       </div>
-      <div>
+      <div class="costResult">
+        <p id="matched" class="matched"></p>
         <output id="difference" aria-live="polite"></output>
         <div id="costBars">
-          <div class="split"><span>Subscription</span><b id="recurring"></b></div><div class="meter"><i></i></div>
+          <div class="split"><span id="subPeriod">Subscription</span><b id="recurring"></b></div><div class="meter"><i></i></div>
           <div class="split"><span id="licenseName"></span><b id="fixed"></b></div><div class="meter"><i></i></div>
         </div>
-        <small>$15/month is an editable example. Assumes a constant rate and one license. Excludes taxes and optional upgrades.</small>
+        <p class="stepNote" id="stepNote"></p>
+        <small class="resultCaption">The $15 monthly rate is an example. Assumes a fixed rate and one license. Excludes taxes and optional upgrades.</small>
       </div>
     </section>
     <script>
@@ -1138,12 +1731,19 @@
       let shownTotal=null,anim;
       function compare(){
         if(anim)cancelAnimationFrame(anim);
-        const years=+$('horizon').value,price=+$('tierCost').value*100,monthly=$('monthly');
+        const years=+$('horizon').value,monthly=$('monthly'),people=+$('people').value;
+        const seats=$('costBasis').value==='person'?people:1;
+        const [name,limit,amount]=people>20?['Business',150,299]:people>5||$('needApproval').checked?['Team',20,149]:['Solo',5,49];
+        const price=amount*100;
+        $('peopleCount').textContent=people+(people===1?' member':' members');
+        $('matched').textContent='GanttOWN '+name+' · '+usd(price)+' once';
+        $('stepNote').textContent='This price covers up to '+limit+' members.'+(limit===150?'':limit===5?' At 6, Team is $149.':' At 21, Business is $299.');
+        $('subPeriod').textContent='Subscription · '+years+(years===1?' year':' years');
         $('years').textContent=years+' year'+(years===1?'':'s');
         const valid=monthly.value!==''&&monthly.validity.valid;
         $('costBars').hidden=!valid;
         if(!valid){$('difference').textContent='Enter a monthly cost from $0 to $1,000,000 with up to two decimal places.';return}
-        const total=Math.round(monthly.valueAsNumber*100)*12*years,diff=total-price;
+        const total=Math.round(monthly.valueAsNumber*100)*seats*12*years,diff=total-price;
         $('difference').textContent=diff===0?'Both cost the same':diff>0?'You save '+usd(diff):'GanttOWN costs '+usd(-diff)+' more';
         $('fixed').textContent=usd(price);
         const from=shownTotal;
@@ -1157,12 +1757,14 @@
           }
           anim=requestAnimationFrame(count);
         }else{shownTotal=total;$('recurring').textContent=usd(total)}
-        $('licenseName').textContent='GanttOWN '+$('tierCost').selectedOptions[0].textContent.split(' ·')[0];
+        $('licenseName').textContent='GanttOWN '+name+' · one payment';
         document.querySelectorAll('#costBars i').forEach((el,i)=>el.style.width=100*(i?price:total)/Math.max(total,price)+'%');
       }
       $('savings').addEventListener('input',compare);compare();
     })();
     </script>
+    <p class="feature-more"><a href="/gantt-chart-software-without-subscription">Compare one-time licenses and see which updates are included</a></p>
+    <p class="feature-more">Already have a license? <a href="/download">Get the Mac installer</a></p>
     <p class="feature-more"><a href="/omniplan-alternative">Compare GanttOWN with OmniPlan</a></p>
     <div class="refund-note">
       <div class="rn-icon">🛟</div>
