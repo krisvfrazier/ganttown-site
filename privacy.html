@@ -267,7 +267,7 @@
     <p>We use Google Analytics to measure visits, pricing clicks, checkout starts and successful Windows waitlist signups. We do not send form contents with these events. To exclude this browser from our site analytics and Meta pixel, <a class="inline" href="/#exclude-visits">turn tracking off</a>. To undo that choice, <a class="inline" href="/#include-visits">turn tracking on</a>. This preference uses local browser storage, applies on subsequent page loads and does not control the separate checkout site.</p>
 
     <h2>Purchases</h2>
-    <p>When you click a purchase button, Google Analytics records the plan and its listed price as a checkout start. A click alone does not count as a sale.</p>
+    <p>When you click a purchase button, Google Analytics records the plan and its listed price as a checkout start. A click alone does not count as a sale. When Analytics is active, we pass pseudonymous browser and session identifiers to Stripe to match a paid order to its visit. After Stripe confirms payment, we report the plan, payment currency, price after discounts, tax, a unique transaction reference and these identifiers to Google Analytics. We exclude your name, email and license key from the purchase event. To opt out before checkout, <a class="inline" href="/#exclude-visits">exclude this browser</a>.</p>
     <p>Stripe handles checkout and collects your payment details. After payment, we use your email address and order details to issue your license and send your key and download link through Postmark. To move a license off a machine, use <a class="inline" href="https://ownsuite.io/deactivate">Manage Licenses</a>.</p>
 
     <h2>Forms</h2>
