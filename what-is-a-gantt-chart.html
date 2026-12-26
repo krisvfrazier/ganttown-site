@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <script defer src="/analytics.js"></script>
   <link rel="icon" type="image/svg+xml" href="/logo-mark.svg"/>
-  <title>What Is a Gantt Chart? A Plain-English Guide (with Examples) | GanttOWN</title>
-  <meta name="description" content="What a Gantt chart is, how it works, why it beats spreadsheets and to-do lists for scheduling, who it serves best, and a short history of who invented it and why."/>
+  <title>What Is a Gantt Chart? An Interactive Example and a Short History | GanttOWN</title>
+  <meta name="description" content="A Gantt chart maps tasks across time. Try a birthday surprise, see how a delay affects the plan and trace the idea back to the steel mills of the 1890s."/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 
   <!-- Open Graph -->
-  <meta property="og:title" content="What Is a Gantt Chart? A Plain-English Guide (with Examples)"/>
-  <meta property="og:description" content="How Gantt charts work, why they beat spreadsheets and to-do lists, who they serve best, and a short history of who invented them and why."/>
+  <meta property="og:title" content="What Is a Gantt Chart? An Interactive Example and a Short History"/>
+  <meta property="og:description" content="A Gantt chart maps tasks across time. Try a birthday surprise, see how a delay affects the plan and trace the idea back to the steel mills of the 1890s."/>
   <meta property="og:type" content="article"/>
   <meta property="og:url" content="https://ganttown.com/what-is-a-gantt-chart"/>
   <meta property="og:image" content="https://ganttown.com/images/schedule.png"/>
@@ -23,8 +23,8 @@
   <meta property="og:site_name" content="GanttOWN"/>
   <meta property="og:locale" content="en_US"/>
   <meta name="twitter:card" content="summary_large_image"/>
-  <meta name="twitter:title" content="What Is a Gantt Chart? A Plain-English Guide"/>
-  <meta name="twitter:description" content="How Gantt charts work, why they beat spreadsheets and to-do lists, and who invented them."/>
+  <meta name="twitter:title" content="What Is a Gantt Chart? An Interactive Example and a Short History"/>
+  <meta name="twitter:description" content="A Gantt chart maps tasks across time. Try a birthday surprise, see how a delay affects the plan and trace the idea back to the steel mills of the 1890s."/>
   <meta name="twitter:image" content="https://ganttown.com/images/schedule.png"/>
   <link rel="canonical" href="https://ganttown.com/what-is-a-gantt-chart"/>
 
@@ -32,8 +32,8 @@
   {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "What Is a Gantt Chart? A Plain-English Guide (with Examples)",
-    "description": "What a Gantt chart is, how it works, why it beats spreadsheets and to-do lists for scheduling, who it serves best, and a short history of who invented it and why.",
+    "headline": "What Is a Gantt Chart? An Interactive Example and a Short History",
+    "description": "A Gantt chart maps tasks across time. Try a birthday surprise, see how a delay affects the plan and trace the idea back to the steel mills of the 1890s.",
     "image": {
       "@type": "ImageObject",
       "url": "https://ganttown.com/images/schedule.png",
@@ -41,7 +41,7 @@
       "height": 1097
     },
     "datePublished": "2026-07-15",
-    "dateModified": "2026-11-14",
+    "dateModified": "2026-12-26",
     "author": { "@type": "Organization", "name": "OwnSuite" },
     "publisher": {
       "@type": "Organization",
@@ -115,91 +115,6 @@
     .mobile-link:last-child { border-bottom:none; }
     .mobile-cta { margin-top:10px; text-align:center; font-weight:600; color:#fff; background:var(--indigo); border-radius:8px; border-bottom:none; }
 
-    /* ── ARTICLE LAYOUT ── */
-    .article { max-width:760px; margin:0 auto; padding:120px 40px 40px; }
-    .breadcrumb { font-size:12px; color:var(--muted); margin-bottom:22px; }
-    .breadcrumb a { color:var(--subtle); text-decoration:none; }
-    .breadcrumb a:hover { color:var(--text); }
-    .article-eyebrow { display:inline-flex; align-items:center; gap:8px; background:rgba(99,102,241,0.1); border:1px solid rgba(99,102,241,0.25); border-radius:20px; padding:5px 14px; font-size:12px; font-weight:600; color:#a5b4fc; margin-bottom:22px; letter-spacing:0.5px; }
-    .article h1 { font-size:clamp(28px,5vw,46px); font-weight:800; letter-spacing:-1px; line-height:1.12; margin-bottom:18px; }
-    .article .lede { font-size:clamp(16px,2.2vw,19px); color:var(--subtle); line-height:1.75; margin-bottom:14px; }
-    .article h2 { font-size:clamp(21px,3.2vw,28px); font-weight:800; letter-spacing:-0.4px; margin:52px 0 16px; }
-    .article h3 { font-size:17px; font-weight:700; margin:28px 0 8px; }
-    .article p { font-size:15.5px; color:var(--subtle); line-height:1.8; margin-bottom:16px; }
-    .article p strong, .article li strong { color:var(--text); font-weight:600; }
-    .article a.inline { color:#a5b4fc; text-decoration:underline; text-underline-offset:2px; }
-    .article ul { list-style:none; margin:0 0 18px; padding:0; display:flex; flex-direction:column; gap:10px; }
-    .article ul li { position:relative; padding-left:26px; font-size:15px; color:var(--subtle); line-height:1.7; }
-    .article ul li::before { content:'✓'; position:absolute; left:0; top:0; color:var(--emerald); font-weight:700; }
-    .article ul.plain li::before { content:'→'; color:var(--indigo); }
-
-    .callout { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--indigo); border-radius:10px; padding:18px 20px; margin:20px 0; }
-    .callout p { margin:0; font-size:14.5px; color:var(--subtle); }
-    .callout strong { color:var(--text); }
-
-    /* ── CSS GANTT VISUAL ── */
-    .gantt-demo { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; margin:26px 0; overflow-x:auto; }
-    .gantt-cap { font-size:12.5px; color:var(--muted); margin-top:14px; line-height:1.6; }
-    .gantt-grid { min-width:560px; display:grid; grid-template-columns:130px repeat(8, 1fr); row-gap:9px; column-gap:0; align-items:center; }
-    .g-head { font-size:10px; font-weight:700; letter-spacing:0.5px; color:var(--muted); text-align:center; padding-bottom:6px; text-transform:uppercase; }
-    .g-head.g-label { text-align:left; }
-    .g-name { font-size:12.5px; font-weight:600; color:var(--text); white-space:nowrap; padding-right:12px; }
-    .g-track { grid-column:2 / -1; position:relative; height:22px; }
-    /* faint vertical week guides behind the bars */
-    .g-track::before {
-      content:''; position:absolute; inset:0; border-radius:4px;
-      background:repeating-linear-gradient(90deg, transparent 0, transparent calc(12.5% - 1px), var(--border) calc(12.5% - 1px), var(--border) 12.5%);
-      opacity:0.6;
-    }
-    .g-bar {
-      position:absolute; top:2px; height:18px; border-radius:5px;
-      background:linear-gradient(135deg,var(--indigo),var(--violet));
-      display:flex; align-items:center; padding:0 8px;
-      font-size:10.5px; font-weight:700; color:#fff; white-space:nowrap;
-      box-shadow:0 2px 8px rgba(99,102,241,0.25);
-    }
-    .g-bar.crit { background:linear-gradient(135deg,var(--amber),var(--rose)); box-shadow:0 2px 8px rgba(244,63,94,0.28); }
-    .g-milestone {
-      position:absolute; top:1px; width:18px; height:18px; transform:rotate(45deg);
-      background:linear-gradient(135deg,var(--emerald),#0ea5e9); border-radius:3px;
-      box-shadow:0 2px 8px rgba(16,185,129,0.3);
-    }
-    .g-today { position:absolute; top:-6px; bottom:-6px; width:2px; background:var(--rose); opacity:0.7; }
-    .g-today::after { content:'Today'; position:absolute; top:-16px; left:50%; transform:translateX(-50%); font-size:9px; font-weight:700; color:var(--rose); white-space:nowrap; }
-    .g-legend { display:flex; flex-wrap:wrap; gap:16px; margin-top:16px; padding-top:14px; border-top:1px solid var(--border); }
-    .g-legend span { display:inline-flex; align-items:center; gap:7px; font-size:11.5px; color:var(--subtle); }
-    .g-chip { width:14px; height:14px; border-radius:4px; flex-shrink:0; }
-    .g-chip.normal { background:linear-gradient(135deg,var(--indigo),var(--violet)); }
-    .g-chip.crit { background:linear-gradient(135deg,var(--amber),var(--rose)); }
-    .g-chip.ms { background:linear-gradient(135deg,var(--emerald),#0ea5e9); transform:rotate(45deg); border-radius:2px; }
-
-    /* ── COMPARISON TABLE ── */
-    .compare-wrap { overflow-x:auto; margin:24px 0; border:1px solid var(--border); border-radius:12px; }
-    table.compare { width:100%; min-width:560px; border-collapse:collapse; font-size:13.5px; }
-    table.compare th, table.compare td { padding:12px 14px; text-align:left; border-bottom:1px solid var(--border); }
-    table.compare thead th { font-size:11px; letter-spacing:0.5px; text-transform:uppercase; color:var(--muted); font-weight:700; background:var(--surface); }
-    table.compare th.feat { color:var(--text); font-weight:600; }
-    table.compare tbody tr:last-child td { border-bottom:none; }
-    table.compare td.first { color:var(--text); font-weight:600; }
-    table.compare .yes { color:var(--emerald); font-weight:700; }
-    table.compare .no  { color:var(--muted); }
-    table.compare .mid { color:var(--amber); }
-    table.compare col.hl, table.compare th.hl { background:rgba(99,102,241,0.08); }
-    table.compare td.hl { background:rgba(99,102,241,0.06); }
-
-    /* ── WHO CARDS ── */
-    .who-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:22px 0; }
-    .who-card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px; }
-    .who-card strong { display:block; font-size:14px; font-weight:700; margin-bottom:6px; color:var(--text); }
-    .who-card p { font-size:13px; color:var(--subtle); line-height:1.6; margin:0; }
-
-    /* ── CTA BAND ── */
-    .cta-band { background:linear-gradient(135deg,rgba(99,102,241,0.12),rgba(139,92,246,0.08)); border:1px solid rgba(99,102,241,0.28); border-radius:16px; padding:34px 28px; text-align:center; margin:56px 0 8px; }
-    .cta-band h2 { margin:0 0 10px; font-size:clamp(20px,3vw,26px); }
-    .cta-band p { max-width:560px; margin:0 auto 22px; }
-    .btn-primary { background:linear-gradient(135deg,var(--indigo),var(--violet)); color:#fff; font-size:15px; font-weight:700; padding:13px 28px; border-radius:10px; text-decoration:none; transition:opacity 0.2s,transform 0.2s; display:inline-flex; align-items:center; gap:8px; }
-    .btn-primary:hover { opacity:0.9; transform:translateY(-1px); }
-
     footer { padding:48px 40px; text-align:center; border-top:1px solid var(--border); }
     .footer-logo { display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:10px; text-decoration:none; }
     .footer-tagline { font-size:13px; color:var(--muted); margin-bottom:20px; }
@@ -210,12 +125,14 @@
 
     @media(max-width:768px) {
       body > nav { padding:0 20px; }
-      .article { padding:100px 20px 30px; }
+
       .nav-right { display:none; }
       .nav-toggle { display:flex; }
       .mobile-menu { display:flex; }
     }
   </style>
+  <link rel="stylesheet" href="/story.css"/>
+  <script defer src="/story.js"></script>
 </head>
 <body>
 
@@ -225,11 +142,11 @@
       <span class="logo-text">Gantt<span>OWN</span></span>
     </a>
     <div class="nav-right">
-      <a href="/#features" class="nav-link">Features</a>
-      <a href="/#pricing" class="nav-link">Pricing</a>
-      <a href="/#faq" class="nav-link">FAQ</a>
+      <a href="#example" class="nav-link">Example</a>
+      <a href="#read" class="nav-link">How to read it</a>
+      <a href="#history" class="nav-link">History</a>
       <a href="/feedback" class="nav-link">Feedback</a>
-      <a href="/#pricing" class="nav-cta">Get GanttOWN →</a>
+      <a href="/free-gantt-chart-templates" class="nav-cta">Free templates →</a>
     </div>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
       <span></span><span></span><span></span>
@@ -237,125 +154,202 @@
   </nav>
 
   <div class="mobile-menu" id="mobileMenu">
-    <a href="/#features" class="mobile-link">Features</a>
+    <a href="#example" class="mobile-link">Example</a>
     <a href="/#screenshots" class="mobile-link">Screenshots</a>
     <a href="/#pricing" class="mobile-link">Pricing</a>
-    <a href="/#faq" class="mobile-link">FAQ</a>
+    <a href="#history" class="mobile-link">History</a>
     <a href="/feedback" class="mobile-link">Feedback</a>
-    <a href="/#pricing" class="mobile-link mobile-cta">Get GanttOWN →</a>
+    <a href="/free-gantt-chart-templates" class="mobile-link mobile-cta">Free templates →</a>
   </div>
 
-  <article class="article">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Home</a> &nbsp;›&nbsp; What Is a Gantt Chart?
-    </nav>
-
-    <span class="article-eyebrow">📚 Guide</span>
-    <h1>What is a Gantt chart?</h1>
-    <p class="lede" style="font-size:13px;color:var(--muted);margin-bottom:18px;">Updated November 14, 2026</p>
-    <p class="lede">A Gantt chart is a horizontal bar chart that lays your project out along a timeline. Each task is a bar: where it starts, how long it runs, and how it connects to the work around it. In one glance you can see everything that has to happen, in what order, and whether you're on track.</p>
-    <p>It's the clearest way ever invented to answer the two questions every project runs on: <strong>what happens next, and what happens if something slips?</strong> Below is a quick tour of how they work, why they beat the easier tools most people reach for first, who gets the most out of them, and where they came from.</p>
-
-    <h2>How a Gantt chart works</h2>
-    <p>Read a Gantt chart left to right for time and top to bottom for tasks. Here's a simple project, a product launch, drawn the way a Gantt chart shows it:</p>
-
-    <div class="gantt-demo">
-      <div class="gantt-grid" role="img" aria-label="Example Gantt chart of a product launch, showing task bars across eight weeks with dependencies, a highlighted critical path, and a launch milestone.">
-        <div class="g-head g-label">Task</div>
-        <div class="g-head">W1</div><div class="g-head">W2</div><div class="g-head">W3</div><div class="g-head">W4</div>
-        <div class="g-head">W5</div><div class="g-head">W6</div><div class="g-head">W7</div><div class="g-head">W8</div>
-
-        <div class="g-name">Research</div>
-        <div class="g-track"><div class="g-bar crit" style="left:0%; width:25%;">Research</div></div>
-
-        <div class="g-name">Design</div>
-        <div class="g-track"><div class="g-bar crit" style="left:25%; width:25%;">Design</div></div>
-
-        <div class="g-name">Build</div>
-        <div class="g-track"><div class="g-bar crit" style="left:50%; width:37.5%;">Build</div></div>
-
-        <div class="g-name">Copywriting</div>
-        <div class="g-track"><div class="g-bar" style="left:37.5%; width:25%;">Copy</div></div>
-
-        <div class="g-name">QA &amp; testing</div>
-        <div class="g-track"><div class="g-bar" style="left:75%; width:12.5%;">QA</div></div>
-
-        <div class="g-name">Launch</div>
-        <div class="g-track"><div class="g-milestone" style="left:calc(87.5% - 9px);" title="Launch milestone"></div><div class="g-today" style="left:50%;"></div></div>
+  <main><article>
+    <header class="opening wrap">
+      <div>
+        <p class="rubric">An illustrated guide <span>·</span> 4 min read</p>
+        <h1>What is a <br/><em>Gantt chart?</em></h1>
+        <p class="definition">A Gantt chart is a timeline with a horizontal bar for each task. The ends of the bar show when work starts and finishes. Line up the bars and you can see what overlaps and what has to wait.</p>
+        <a class="jump" href="#example">Let’s plan a surprise <span>↓</span></a>
+        <a class="quiet" href="#history">Skip to the history</a>
       </div>
-      <div class="g-legend">
-        <span><i class="g-chip normal"></i> Task</span>
-        <span><i class="g-chip crit"></i> Critical path</span>
-        <span><i class="g-chip ms"></i> Milestone</span>
+      <figure class="party">
+        <svg viewBox="0 0 540 420" aria-hidden="true" class="birthday">
+<defs>
+ <radialGradient id="halo"><stop stop-color="#ffa54d" stop-opacity=".8"/><stop offset="1" stop-color="#ff9e2c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="cream"><stop stop-color="#ffb984"/><stop offset=".34" stop-color="#ffebbd"/><stop offset=".67" stop-color="#f7ba86"/><stop offset="1" stop-color="#cf705f"/></linearGradient>
+ <linearGradient id="pink"><stop stop-color="#eb665e"/><stop offset=".4" stop-color="#ffac81"/><stop offset="1" stop-color="#ad4556"/></linearGradient>
+ <linearGradient id="plate"><stop stop-color="#31728d"/><stop offset=".4" stop-color="#a2eadb"/><stop offset=".9" stop-color="#367091"/></linearGradient>
+ <g id="berry"><path fill="#8abb8a" d="M-1 -7Q-17 -19 -20 -9Q-14 -2 0 -3Q13 -3 15 -17Q4 -17 -1 -7"/><circle r="11" fill="#d74150"/><circle cy="-3" cx="-3" r="6.5" fill="#ff6760"/><circle cy="-5" cx="-5" r="2.5" fill="#ffe2ab"/></g>
+ <path id="glint" d="M0 -10 Q1 -1 7 0Q1 1 0 10Q-1 1 -7 0Q-1 -1 0 -10" fill="#ffdf92"/>
+ <g id="light"><circle r="27" fill="url(#halo)" opacity=".6"/><path d="M-3 -5h6v5h-6z" fill="#bd915a"/><ellipse cy="4" rx="4" ry="6" fill="#ffe5a0"/></g>
+ <g id="fire"><circle cy="-11" r="68" fill="url(#halo)" opacity=".68"/><path d="M0 2Q-16 -3 2 -28 Q1 -22 7 -12 Q13 0 0 2" fill="#ffad3c"/><path d="M0 2Q-8 -2 1 -16 Q10 0 0 2" fill="#fff7bb"/></g>
+</defs>
+<g transform="translate(0 0) scale(1 1)"><path d="M8 34Q114 122 270 8" stroke="#aa926d" fill="none" stroke-width="1.4"/><use href="#light" x="24.2" y="46.1"/><use href="#light" x="62.2" y="64.7"/><use href="#light" x="102.9" y="72.2"/><use href="#light" x="146.4" y="68.4"/><use href="#light" x="192.7" y="53.4"/><use href="#light" x="241.8" y="27.2"/></g><g transform="translate(540 0) scale(-1 1)"><path d="M8 34Q114 122 270 8" stroke="#aa926d" fill="none" stroke-width="1.4"/><use href="#light" x="24.2" y="46.1"/><use href="#light" x="62.2" y="64.7"/><use href="#light" x="102.9" y="72.2"/><use href="#light" x="146.4" y="68.4"/><use href="#light" x="192.7" y="53.4"/><use href="#light" x="241.8" y="27.2"/></g><g class="twinkles"><use href="#glint" transform="translate(473 193) scale(0.8)"/><use href="#glint" transform="translate(518 128) scale(0.25)"/><use href="#glint" transform="translate(469 164) scale(0.8)"/><use href="#glint" transform="translate(507 135) scale(0.25)"/><use href="#glint" transform="translate(33 138) scale(0.4)"/><use href="#glint" transform="translate(58 325) scale(0.25)"/><use href="#glint" transform="translate(55 229) scale(1.1)"/><use href="#glint" transform="translate(97 274) scale(1.1)"/><use href="#glint" transform="translate(484 104) scale(1.1)"/><use href="#glint" transform="translate(63 329) scale(0.8)"/><use href="#glint" transform="translate(481 248) scale(0.25)"/><use href="#glint" transform="translate(67 242) scale(0.4)"/><use href="#glint" transform="translate(487 114) scale(0.8)"/><use href="#glint" transform="translate(520 149) scale(0.4)"/><use href="#glint" transform="translate(504 189) scale(0.8)"/><use href="#glint" transform="translate(37 332) scale(0.8)"/><use href="#glint" transform="translate(58 292) scale(0.8)"/><use href="#glint" transform="translate(479 221) scale(0.25)"/><use href="#glint" transform="translate(445 166) scale(0.25)"/><use href="#glint" transform="translate(511 105) scale(0.4)"/><use href="#glint" transform="translate(482 146) scale(0.4)"/><use href="#glint" transform="translate(48 332) scale(0.4)"/><use href="#glint" transform="translate(488 306) scale(0.8)"/><use href="#glint" transform="translate(119 141) scale(1.1)"/><use href="#glint" transform="translate(508 314) scale(0.8)"/><use href="#glint" transform="translate(471 119) scale(0.25)"/><use href="#glint" transform="translate(85 157) scale(0.8)"/><use href="#glint" transform="translate(440 112) scale(1.1)"/><use href="#glint" transform="translate(470 156) scale(1.1)"/><use href="#glint" transform="translate(500 119) scale(1.1)"/></g>
+<ellipse cx="270" cy="383" rx="207" ry="19" fill="#070c1c" opacity=".6"/>
+<ellipse cx="270" cy="378" rx="85" ry="13" fill="#35708b"/>
+<path d="M228 319Q263 360 189 376Q270 398 351 376Q277 360 312 319" fill="url(#plate)"/>
+<path d="M90 304 Q90 346 270 346 T450 304" fill="url(#plate)"/>
+<ellipse cx="270" cy="304" rx="180" ry="33" fill="#cdebe1"/>
+<ellipse cx="270" cy="305" rx="163" ry="26" fill="#63979d"/>
+<g class="sponge">
+<path d="M122 195H418V298C418 337 122 337 122 298Z" fill="url(#cream)"/>
+<path d="M122 236C122 275 418 275 418 236V251C418 290 122 290 122 251Z" fill="url(#pink)"/>
+<path d="M122 284C122 323 418 323 418 284V298C418 337 122 337 122 298Z" fill="url(#pink)"/>
+<path d="M122 195C122 237 418 237 418 195V218Q411 240 404 221Q390 213 386 242Q377 263 369 241L368 234Q357 221 347 241Q331 253 324 239Q309 228 301 256Q292 272 283 249Q275 234 262 244Q247 264 229 243Q207 226 199 245Q186 274 179 239Q169 220 155 232Q144 236 139 219Q129 216 122 231Z" fill="#fff0ca"/>
+<ellipse cx="270" cy="195" rx="148" ry="32" fill="#fff6d5"/>
+<ellipse cx="270" cy="195" rx="126" ry="23" fill="#ffdfad"/>
+<ellipse cx="407.0" cy="193.0" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="404.4" cy="198.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="396.6" cy="203.7" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="383.9" cy="208.6" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="366.9" cy="212.8" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="346.1" cy="216.3" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="322.4" cy="218.9" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="296.7" cy="220.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="270.0" cy="221.0" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="243.3" cy="220.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="217.6" cy="218.9" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="193.9" cy="216.3" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="173.1" cy="212.8" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="156.1" cy="208.6" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="143.4" cy="203.7" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="135.6" cy="198.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="133.0" cy="193.0" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="135.6" cy="187.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="143.4" cy="182.3" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="156.1" cy="177.4" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="173.1" cy="173.2" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="193.9" cy="169.7" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="217.6" cy="167.1" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="243.3" cy="165.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="270.0" cy="165.0" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="296.7" cy="165.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="322.4" cy="167.1" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="346.1" cy="169.7" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="366.9" cy="173.2" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="383.9" cy="177.4" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="396.6" cy="182.3" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><ellipse cx="404.4" cy="187.5" rx="13.7" ry="8" fill="#fff5d8" stroke="#fbd8a3"/><use href="#berry" x="154" y="186"/><use href="#berry" x="187" y="173"/><use href="#berry" x="348" y="177"/><use href="#berry" x="383" y="191"/><use href="#berry" x="169" y="207"/><use href="#berry" x="217" y="217"/><use href="#berry" x="318" y="216"/><use href="#berry" x="366" y="206"/><use href="#berry" x="270" y="221"/><path d="M243 283l2 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M228 286l4 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M397 268l-3 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M218 290l-3 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M320 279l-3 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M354 278l2 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M397 258l4 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M230 293l4 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M362 279l2 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M406 268l2 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M138 262l2 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M136 266l2 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M240 277l2 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M397 276l4 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M146 259l2 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M236 278l-3 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M406 258l4 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M336 274l2 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M162 267l4 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M269 288l2 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M339 270l4 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M173 265l4 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M298 286l-3 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M197 287l-3 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M277 291l-3 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M259 279l4 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M290 297l-3 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M319 278l-3 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M282 279l2 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M402 265l4 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M205 276l4 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M384 268l2 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M252 282l4 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M252 290l4 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M358 282l-3 4" stroke="#fff2bf" stroke-width="3.3" stroke-linecap="round"/><path d="M256 292l2 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M322 273l4 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/><path d="M303 290l-3 4" stroke="#85547c" stroke-width="3.3" stroke-linecap="round"/><path d="M176 281l2 4" stroke="#cb535a" stroke-width="3.3" stroke-linecap="round"/><path d="M219 275l2 4" stroke="#2f8184" stroke-width="3.3" stroke-linecap="round"/></g>
+<g class="candles"><path d="M237 112v-14M303 112v-14M233 178v18M303 180v16" stroke="#bb7956" stroke-width="4"/>
+<g stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path d="M215 117H259L232 180M327 149A23 32 0 1 1 281 149A23 32 0 1 1 327 149" stroke="#bd5452" stroke-width="19"/>
+<path d="M215 114H259L232 177M327 146A23 32 0 1 1 281 146A23 32 0 1 1 327 146" stroke="#ffb24f" stroke-width="15"/>
+<path d="M215 111H256L231 171M322 131Q305 92 285 132M286 156Q294 182 311 172" stroke="#ffe99a" stroke-width="4"/>
+</g></g>
+<g class="litCake"><g transform="translate(237 99)"><use class="flame" href="#fire"/></g><g transform="translate(303 99)"><use class="flame" href="#fire"/></g></g>
+<g class="wishes"><g transform="translate(187 195) rotate(118)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(116 98) rotate(68)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(236 188) rotate(147)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(263 75) rotate(167)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(161 132) rotate(54)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(469 245) rotate(96)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(80 179) rotate(103)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(491 183) rotate(3)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(484 313) rotate(149)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(220 354) rotate(125)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(256 334) rotate(66)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(270 105) rotate(106)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(136 128) rotate(92)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(157 346) rotate(97)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(273 359) rotate(50)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(409 278) rotate(32)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(417 248) rotate(165)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(107 142) rotate(111)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(156 227) rotate(96)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(211 144) rotate(83)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(149 110) rotate(126)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(282 72) rotate(104)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(90 116) rotate(127)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(175 263) rotate(33)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(120 153) rotate(37)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(478 85) rotate(74)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(67 66) rotate(75)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(312 181) rotate(165)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(304 156) rotate(144)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(437 353) rotate(7)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(313 335) rotate(18)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(180 172) rotate(157)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(286 130) rotate(128)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(62 212) rotate(95)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(268 190) rotate(126)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(152 26) rotate(153)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(218 287) rotate(38)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(98 334) rotate(142)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(60 222) rotate(28)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(113 354) rotate(50)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(64 159) rotate(4)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(435 71) rotate(35)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(152 180) rotate(164)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(195 332) rotate(84)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(263 67) rotate(98)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(364 258) rotate(26)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(314 187) rotate(117)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(485 271) rotate(23)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(192 333) rotate(31)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(430 58) rotate(173)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(388 41) rotate(39)"><rect width="5" height="12" rx="2" fill="#76edd6"/></g><g transform="translate(487 173) rotate(107)"><rect width="5" height="12" rx="2" fill="#ff7879"/></g><g transform="translate(95 217) rotate(14)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g><g transform="translate(303 231) rotate(105)"><rect width="5" height="12" rx="2" fill="#ffda7e"/></g><g transform="translate(335 144) rotate(144)"><rect width="5" height="12" rx="2" fill="#b2a0ff"/></g></g><g class="wisps" fill="none" stroke="#d7d8ff" stroke-width="2" stroke-linecap="round"><path d="M237 95q-12 -10 0 -21t0 -23M303 95q10 -6 1 -18t0 -25"/></g></svg>
+        <figcaption><span id="wishText" role="status">Dad turns 70 tonight. He thinks it’s just dinner.</span>
+        <button id="wish" hidden>Blow out the candles</button></figcaption>
+      </figure>
+    </header>
+    <section class="demo wrap" id="example">
+      <div class="chapter"><span>01</span> A Gantt chart example</div>
+      <h2>He’ll be here at <em>six.</em></h2>
+      <p class="lead">You’re baking. Your sister Jo is hanging lights. The frosting will slide right off a warm cake, but Jo can get started whenever she likes.</p>
+      <figure class="planner">
+        <div class="panelHead"><h3>Saturday afternoon</h3><span>3–7 PM</span></div>
+        <div class="plan" role="img" aria-label="Bake from 3 to 3:30, cool until 4:30, then decorate until 5:30. Jo hangs lights from 3:30 to 4:30. Dad arrives at 6.">
+          <div class="labels"><span>Bake</span><span>Let it cool</span><span>Decorate</span><span>Hang lights</span><span>Dad arrives</span></div>
+          <div class="hours">
+            <div class="times"><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span></div>
+            <div class="chain">
+              <div class="job bake"><i></i></div>
+              <div class="job cool"><i></i></div>
+              <div class="job frost"><i></i></div>
+            </div>
+            <div class="job lights"><i></i></div>
+            <div class="arrival"><b></b></div>
+          </div>
+        </div>
+        <div class="controls" hidden>
+          <div class="pick" role="group" aria-label="When can baking start?">
+            <button data-delay="0" aria-pressed="true">On time</button><button data-delay="1" aria-pressed="false">30 min late</button><button data-delay="2" aria-pressed="false">1 hour late</button>
+          </div>
+          <button class="help" hidden>Ask Jo to help decorate</button>
+        </div>
+        <figcaption aria-live="polite" aria-atomic="true"><strong id="finish">Cake ready at 5:30. Half an hour to spare.</strong> <span id="comment">The lights go up while the cake cools. Try starting the baking late.</span></figcaption>
+      </figure>
+      <div class="read" id="read">
+        <h2>How to read a Gantt chart</h2>
+        <dl>
+          <div><dt><i class="barMark"></i>Tasks &amp; duration</dt><dd>Read across a row. The cake takes 30 minutes to bake. Cooling takes an hour, so its bar is twice as long.</dd></div>
+          <div><dt><i class="lineMark"></i>Dependencies</dt><dd>Follow the arrows. Baking has to finish before cooling can start. That link is a finish-to-start dependency.</dd></div>
+          <div><dt><i class="diamond"></i>Milestones</dt><dd>The diamond marks Dad’s arrival. A milestone is a moment on the calendar. It takes up no time of its own.</dd></div>
+          <div><dt><i class="chainMark"></i>Critical path &amp; slack</dt><dd>Baking, cooling and decorating set the earliest time the cake can be ready. That’s the critical path to a finished cake. The original plan leaves 30 minutes of slack before the doorbell rings.</dd></div>
+        </dl>
       </div>
-      <p class="gantt-cap">Each bar is a task placed on the calendar. Some tasks can't start until an earlier one finishes: <strong>Design</strong> waits on <strong>Research</strong>, <strong>Build</strong> waits on <strong>Design</strong>. That chain of must-finish-first tasks is the <strong>critical path</strong> (shown in amber): the sequence that decides your finish date. The diamond is a <strong>milestone</strong>, a key checkpoint with no duration, like the launch itself.</p>
-    </div>
-
-    <p>The building blocks are always the same:</p>
-    <ul>
-      <li><strong>Tasks:</strong> the individual pieces of work, one bar each.</li>
-      <li><strong>Duration:</strong> how long a task runs, shown by the length of its bar.</li>
-      <li><strong>Dependencies:</strong> links that say "this can't start until that finishes," so the schedule reflects reality instead of wishful thinking.</li>
-      <li><strong>Milestones:</strong> zero-length checkpoints that mark a deadline, a hand-off, or a launch.</li>
-      <li><strong>The critical path:</strong> the longest chain of dependent tasks. If any of them slips, the whole project's end date slips with it.</li>
-    </ul>
-    <div class="callout"><p><strong>The magic moment:</strong> move one task and a good Gantt tool cascades every dependent task forward automatically, and instantly tells you whether your deadline still holds. That single behaviour is why Gantt charts have outlived every trend for over a century.</p></div>
-
-    <h2>Why a Gantt chart beats the easier tools</h2>
-    <p>Most people start a project in whatever's already open: a spreadsheet, a to-do app, a shared calendar, or a whiteboard. Those are fine for a list of things to do. They fall apart the moment the work has an <em>order</em>, because none of them understand that one task depends on another.</p>
-
-    <div class="compare-wrap">
-      <table class="compare">
-        <colgroup><col/><col/><col/><col/><col class="hl"/></colgroup>
-        <thead>
-          <tr>
-            <th class="feat">Can it…</th>
-            <th>Spreadsheet</th>
-            <th>To-do app</th>
-            <th>Calendar</th>
-            <th class="hl">Gantt chart</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td class="first">Show the whole timeline at a glance</td><td class="mid">Sort of</td><td class="no">No</td><td class="mid">Sort of</td><td class="hl yes">Yes</td></tr>
-          <tr><td class="first">Link tasks that depend on each other</td><td class="no">No</td><td class="no">No</td><td class="no">No</td><td class="hl yes">Yes</td></tr>
-          <tr><td class="first">Cascade dates when something slips</td><td class="no">No</td><td class="no">No</td><td class="no">No</td><td class="hl yes">Yes</td></tr>
-          <tr><td class="first">Show which tasks decide the deadline</td><td class="no">No</td><td class="no">No</td><td class="no">No</td><td class="hl yes">Yes</td></tr>
-          <tr><td class="first">Track a baseline vs. actual progress</td><td class="mid">Manual</td><td class="no">No</td><td class="no">No</td><td class="hl yes">Yes</td></tr>
-          <tr><td class="first">Keep a simple flat checklist</td><td class="yes">Yes</td><td class="yes">Yes</td><td class="mid">Sort of</td><td class="hl yes">Yes</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <p>The pattern is clear. A spreadsheet can <em>hold</em> your dates, but it doesn't <em>know</em> that pushing "Design" a week late shoves "Build," "QA," and your launch a week later too. You have to re-do all that math by hand, every time, and hope you didn't miss a cell. A Gantt chart does it for you. A to-do list tells you <em>what</em> to do but never <em>when</em>, or in what order, or what's now at risk. A calendar shows time but has no concept of one task waiting on another.</p>
-    <p>That's the real difference: easier tools store information, a Gantt chart <strong>models the plan</strong>. Ask it "what happens if this is late?" and it answers instantly, in colour, across the whole project.</p>
-
-    <h2>Who Gantt charts serve best</h2>
-    <p>Gantt charts shine whenever work has to happen in a sequence, spans more than a few days, and involves more than one person. That covers a lot of teams:</p>
-
-    <div class="who-grid">
-      <div class="who-card"><strong>🏗 Construction &amp; trades</strong><p>Phases, subcontractors, and inspections that each have to finish before the next can start.</p></div>
-      <div class="who-card"><strong>💻 IT &amp; software</strong><p>Release schedules, migrations, and sprint plans where blockers ripple downstream fast.</p></div>
-      <div class="who-card"><strong>📣 Marketing &amp; events</strong><p>Campaign and launch timelines with a fixed date everything else has to line up behind.</p></div>
-      <div class="who-card"><strong>🏢 Operations &amp; PMO</strong><p>Any team coordinating a shared schedule across people who need to see the same plan.</p></div>
-      <div class="who-card"><strong>🎓 Consulting &amp; agencies</strong><p>Client deliverables with dependencies, hand-offs, and deadlines you're accountable to.</p></div>
-      <div class="who-card"><strong>🏭 Manufacturing</strong><p>Production runs and roll-outs where the sequence of steps determines the finish date.</p></div>
-    </div>
-
-    <p><strong>Where a Gantt chart is overkill:</strong> a five-item errand list, a solo task you'll finish today, or work with no dependencies and no deadline. If order doesn't matter, a checklist is genuinely enough. The moment order <em>does</em> matter, a Gantt chart earns its place.</p>
-
-    <h2>A very brief history</h2>
-    <p>The chart is named after <strong>Henry L. Gantt</strong>, an American mechanical engineer who popularised it in the <strong>1910s</strong>. Working in the factories of the early industrial age, he needed a way to see, at a glance, whether production was ahead of or behind schedule, so managers could act on a slip while there was still time to fix it. His visual bars-against-a-timeline did exactly that, and they spread quickly through manufacturing and, famously, into large engineering and infrastructure projects.</p>
-    <div class="callout"><p><strong>A footnote for the curious:</strong> a Polish engineer named <strong>Karol Adamiecki</strong> devised a strikingly similar chart, the "harmonogram," about fifteen years earlier, but published it in Polish and Russian, so it never reached a wide audience. Gantt's version, in English at the dawn of modern management, is the one the world adopted, and the name stuck.</p></div>
-    <p>More than a century later the format has barely changed, because it solves a problem that never goes away: work happens in an order, and someone has to see that order clearly. Software just made the bars move on their own.</p>
-
-    <div class="cta-band">
-      <h2>A Gantt chart for Mac, bought once</h2>
-      <p>GanttOWN keeps phases, dependencies, and the critical path in one .gantt file. macOS 13 or later. No subscription, and the plan stays on your Mac. Compare it with <a class="inline" href="/omniplan-alternative">OmniPlan</a> or <a class="inline" href="/merlin-project-alternative">Merlin Project</a>, or <a class="inline" href="/import-microsoft-project-on-mac">open a Microsoft Project file</a>.</p>
-      <a href="/#screenshots" class="btn-primary">See it on a Mac →</a>
-    </div>
-  </article>
-
+    </section>
+    <section class="archive" id="history">
+      <div class="wrap">
+        <div class="chapter"><span>02</span> A short history</div>
+        <h2>Before the birthday cake,<br/><em>there was a steel mill.</em></h2>
+        <p class="lead">Imagine standing beside a rolling mill. Hot steel is coming through. One crew is ready, another is waiting. How do you get everyone working in time with each other?</p>
+        <div class="past">
+          <figure class="mill">
+            <svg viewBox="0 0 480 284" aria-hidden="true">
+              <defs>
+                <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 5L5 0" stroke="#30424b" stroke-width=".65"/></pattern>
+                <pattern id="windows" width="22" height="36" patternUnits="userSpaceOnUse"><path fill="#f5dbad" d="M1 1H20V31H1Z"/><path d="M10 0V32M0 15H20" stroke="#39434a" stroke-width="2"/></pattern>
+                <g id="wheel" stroke="#243743" fill="#f9edd4">
+                  <circle r="53" fill="none" stroke-width="12" stroke-dasharray="9 7.65"/><circle r="49" stroke-width="6"/><circle r="40" fill="url(#hatch)" stroke-width="2"/>
+                  <path d="M-42 0H42M0 -42V42M-30 -30L30 30M-30 30L30 -30" stroke-width="6"/><circle r="13" stroke-width="4"/><circle r="5" fill="#d35e35"/>
+                </g>
+              </defs>
+              <circle cx="323" cy="105" r="78" fill="#dc6743"/>
+              <g fill="#243743">
+                <path d="M22 210V110L100 72V110L178 72V110L256 72V210Z"/>
+                <path d="M106 97L110 33H127L131 100M184 96L189 15H205L209 94M230 95L235 48H250L254 95"/>
+                <path d="M107 33h23v6h-23zm79 -18h22v6h-22zm46 33h21v6h-21z"/>
+                <path fill="url(#windows)" d="M34 118H242V186H34Z"/>
+                <path d="M261 214V133L331 102L401 133V214Z"/>
+                <path fill="url(#hatch)" d="M399 144L453 115V214H399Z"/>
+                <path d="M4 212H476V223H4Z"/>
+              </g>
+              <path d="M0 228H480M12 233H168M360 233H464M102 61H14M36 50H4M327 59H468M400 49H458" fill="none" stroke="#243743"/>
+              <path d="M14 198H470" stroke="#ffb23c" stroke-width="9"/><path class="steel" d="M14 198H470" stroke="#fff0b2" stroke-width="4" stroke-dasharray="33 60"/>
+              <g transform="translate(260 189)"><use href="#wheel" class="gear"/></g>
+              <g transform="translate(352 224) scale(.73)"><use href="#wheel" class="gear reverse"/></g>
+              <g transform="translate(163 227) scale(.86)"><use href="#wheel" class="gear reverse"/></g>
+            </svg>
+            <figcaption>Fig. 1 &nbsp;·&nbsp; A rolling mill, illustrated</figcaption>
+          </figure>
+          <div><p class="year">1890s – 1903 &nbsp; / &nbsp; Poland</p>
+            <h3>Who’s waiting on whom?</h3>
+            <p>Polish engineer <strong>Karol Adamiecki</strong> studied the timing of work at the Huta Bankowa steelworks in Dąbrowa Górnicza. In 1903 he presented a graphical way to coordinate work. His approach became known as the <em>harmonogram</em>.</p>
+            <p>Put several operations on the same time scale and the empty spaces tell a story. Here’s a machine sitting idle. There’s the earlier job it’s waiting for.</p>
+          </div>
+        </div>
+        <div class="past second">
+          <div><p class="year">1917 &nbsp; / &nbsp; United States</p>
+            <h3>Why is it called a Gantt chart?</h3>
+            <p>It takes its name from American engineer <strong>Henry L. Gantt</strong>. During World War I, the U.S. Army’s Ordnance Department had a problem. Orders had grown from hundreds of items to millions. Pages of typed figures made it hard to tell which factories were falling behind.</p>
+            <p>Gantt built on his earlier scheduling work to put the promise and the progress on the same page. A gap between them was a reason to ask what had happened.</p>
+          </div>
+          <figure class="sheet">
+            <div class="ledger">
+              <div class="ledgerTitle">Works No. 4 <span>Order 217</span></div>
+              <div class="rules"><span>JUNE</span><span>MON</span><span>TUE</span><span>WED</span><span>THU</span><span>FRI</span></div>
+              <div class="rules ink"><span>Cut</span><i></i><b></b></div>
+              <div class="rules ink"><span>Turn</span><i></i><b></b></div>
+              <div class="rules ink"><span>Fit</span><i></i><b></b></div>
+              <div class="inkKey"><span>Planned</span><span>Completed</span></div>
+            </div>
+            <figcaption>Fig. 2 &nbsp;·&nbsp; A fictional shop order, after Wallace Clark, 1922</figcaption>
+          </figure>
+        </div>
+        <div class="paperEnd"><p class="year">1922 &nbsp; / &nbsp; In print</p>
+          <h3>Two strokes of a pen.</h3>
+          <p>In <cite>The Gantt Chart</cite>, Wallace Clark described a way to track a shop order. A thin line showed the work scheduled. A heavier line underneath recorded how much was done. Look at “Turn” in the example. Even without a column of numbers, you can see how far the work has come.</p>
+          <p>Today’s charts can link tasks and recalculate dates. The question behind those lines still sounds familiar.</p>
+          <blockquote>“Are we going to be ready?”</blockquote>
+        </div>
+        <details class="sources"><summary>From the archives · Sources &amp; further reading</summary>
+          <p><a href="https://wz.pw.edu.pl/index.php/wz/layout/set/print/Wydzial/Tradycja/Historia/100-lecie/Karol-Adamiecki/Organizacja-pracy-wedlug-metody-wykreslnej.-W-100-lecie-ogloszenia-2003">Warsaw University of Technology</a> on Adamiecki’s steelworks research and his 1903 presentation (in Polish).</p>
+          <p><a href="https://journals.aom.org/doi/10.5465/255537">The Harmonogram of Karol Adamiecki</a>, Academy of Management Journal.</p>
+          <p><a href="https://upload.wikimedia.org/wikipedia/commons/c/c6/The_Gantt_chart_%28IA_ganttchart00clar%29.pdf">Wallace Clark, The Gantt Chart (1922)</a>. See the preface on wartime orders and the discussion of the layout chart for the two line weights.</p>
+        </details>
+      </div>
+    </section>
+    <section class="wrap homeward">
+      <div class="chapter"><span>03</span> Back to the kitchen</div>
+      <h2>When is a list <em>enough?</em></h2>
+      <div class="compare-wrap">
+        <div><h3>At the grocery store</h3><p>Eggs, butter, flour, candles. Grab them in any order. A checklist works beautifully.</p></div>
+        <div><h3>Back at the oven</h3><p>Now the order matters. The bars show that Jo can hang the lights while you wait for the cake to cool.</p></div>
+        <div><h3>When plans change</h3><p>You can draw a Gantt chart in a spreadsheet. Scheduling software with linked tasks can also move the affected dates for you.</p></div>
+      </div>
+      <h2>Make your first Gantt chart</h2>
+      <ol class="steps">
+        <li>Pick a finish line. Write down when it matters and who’s counting on it.</li>
+        <li>List the tasks and give each one a realistic duration.</li>
+        <li>Draw a bar for each task on the same calendar. Stack work that can happen at the same time.</li>
+        <li>Link the tasks that have to wait. Try one delay and look for room to recover.</li>
+      </ol>
+      <div class="examples"><h3>Try a schedule you recognize</h3>
+        <a href="/wedding-planning-gantt-chart-template">Planning a wedding <span>→</span></a>
+        <a href="/construction-scheduling-software-for-mac">Remodeling a kitchen <span>→</span></a>
+        <a href="/product-launch-gantt-chart-template">Launching a product <span>→</span></a>
+      </div>
+    </section>
+    <section class="cta-band"><div class="wrap">
+      <div><div class="chapter">The idea today</div><h2>The part Dad <em>never sees.</em></h2>
+        <p>He sees the lights, the crooked candles and everyone who made it. You know how much had to happen in the right order to get them there.</p>
+        <p>That’s what we built GanttOWN for. Lay out a project on your Mac, link the tasks and see what moves when a date changes.</p>
+        <a class="jump" href="/free-gantt-chart-templates">Explore free templates →</a>
+        <a class="quiet" href="/">See GanttOWN for Mac</a>
+      </div>
+      <figure><img src="/images/schedule.png" width="2000" height="1097" loading="lazy" alt="A kitchen remodel in GanttOWN with linked tasks and a critical path in red."/><figcaption>Hendricks Remodel · GanttOWN for Mac</figcaption></figure>
+    </div></section>
+    <p class="byline">Written by OwnSuite · Updated December 26, 2026</p>
+  </article></main>
   <footer>
     <a href="/" class="footer-logo">
       <img src="/logo-mark.svg" alt="" class="logo-mark"/>
@@ -369,9 +363,9 @@
       <a href="/omniplan-alternative">OmniPlan Alternative</a>
       <a href="/merlin-project-alternative">Merlin Alternative</a>
       <a href="/import-microsoft-project-on-mac">Open Microsoft Project on a Mac</a>
-      <a href="/#features">Features</a>
+      <a href="#example">Example</a>
       <a href="/#pricing">Pricing</a>
-      <a href="/#faq">FAQ</a>
+      <a href="#history">History</a>
       <a href="/feedback">Feedback</a>
       <a href="/privacy">Privacy</a>
       <a href="https://ownsuite.io">OwnSuite</a>
@@ -440,9 +434,11 @@
       wire('.nav-cta', 'nav');
       wire('.mobile-cta', 'mobile_nav');
       wire('.cta-band a', 'cta_band');
+      wire('.examples a', 'examples');
 
       // 4. Section-in-view: precise "did they reach it" signals, fired once each.
       var sections = [
+        { sel: '#history', event: 'viewed_history' },
         { sel: '.compare-wrap', event: 'viewed_comparison' },
         { sel: '.cta-band',     event: 'viewed_cta_band' }
       ];
