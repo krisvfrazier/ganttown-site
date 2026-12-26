@@ -39,7 +39,7 @@
       "height": 1097
     },
     "datePublished": "2026-12-24",
-    "dateModified": "2026-12-24",
+    "dateModified": "2026-12-26",
     "author": { "@type": "Organization", "name": "OwnSuite" },
     "publisher": {
       "@type": "Organization",
@@ -111,91 +111,6 @@
     .mobile-link:last-child { border-bottom:none; }
     .mobile-cta { margin-top:10px; text-align:center; font-weight:600; color:#fff; background:var(--indigo); border-radius:8px; border-bottom:none; }
 
-    /* ── ARTICLE LAYOUT ── */
-    .article { max-width:760px; margin:0 auto; padding:120px 40px 40px; }
-    .breadcrumb { font-size:12px; color:var(--muted); margin-bottom:22px; }
-    .breadcrumb a { color:var(--subtle); text-decoration:none; }
-    .breadcrumb a:hover { color:var(--text); }
-    .article-eyebrow { display:inline-flex; align-items:center; gap:8px; background:rgba(99,102,241,0.1); border:1px solid rgba(99,102,241,0.25); border-radius:20px; padding:5px 14px; font-size:12px; font-weight:600; color:#a5b4fc; margin-bottom:22px; letter-spacing:0.5px; }
-    .article h1 { font-size:clamp(28px,5vw,46px); font-weight:800; letter-spacing:-1px; line-height:1.12; margin-bottom:18px; }
-    .article .lede { font-size:clamp(16px,2.2vw,19px); color:var(--subtle); line-height:1.75; margin-bottom:14px; }
-    .article h2 { font-size:clamp(21px,3.2vw,28px); font-weight:800; letter-spacing:-0.4px; margin:52px 0 16px; }
-    .article h3 { font-size:17px; font-weight:700; margin:28px 0 8px; }
-    .article p { font-size:15.5px; color:var(--subtle); line-height:1.8; margin-bottom:16px; }
-    .article p strong, .article li strong { color:var(--text); font-weight:600; }
-    .article a.inline { color:#a5b4fc; text-decoration:underline; text-underline-offset:2px; }
-    .article ul { list-style:none; margin:0 0 18px; padding:0; display:flex; flex-direction:column; gap:10px; }
-    .article ul li { position:relative; padding-left:26px; font-size:15px; color:var(--subtle); line-height:1.7; }
-    .article ul li::before { content:'✓'; position:absolute; left:0; top:0; color:var(--emerald); font-weight:700; }
-    .article ul.plain li::before { content:'→'; color:var(--indigo); }
-
-    .callout { background:var(--surface); border:1px solid var(--border); border-left:3px solid var(--indigo); border-radius:10px; padding:18px 20px; margin:20px 0; }
-    .callout p { margin:0; font-size:14.5px; color:var(--subtle); }
-    .callout strong { color:var(--text); }
-
-    /* ── CSS GANTT VISUAL ── */
-    .gantt-demo { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:20px; margin:26px 0; overflow-x:auto; }
-    .gantt-cap { font-size:12.5px; color:var(--muted); margin-top:14px; line-height:1.6; }
-    .gantt-grid { min-width:560px; display:grid; grid-template-columns:130px repeat(8, 1fr); row-gap:9px; column-gap:0; align-items:center; }
-    .g-head { font-size:10px; font-weight:700; letter-spacing:0.5px; color:var(--muted); text-align:center; padding-bottom:6px; text-transform:uppercase; }
-    .g-head.g-label { text-align:left; }
-    .g-name { font-size:12.5px; font-weight:600; color:var(--text); white-space:nowrap; padding-right:12px; }
-    .g-track { grid-column:2 / -1; position:relative; height:22px; }
-    /* faint vertical week guides behind the bars */
-    .g-track::before {
-      content:''; position:absolute; inset:0; border-radius:4px;
-      background:repeating-linear-gradient(90deg, transparent 0, transparent calc(12.5% - 1px), var(--border) calc(12.5% - 1px), var(--border) 12.5%);
-      opacity:0.6;
-    }
-    .g-bar {
-      position:absolute; top:2px; height:18px; border-radius:5px;
-      background:linear-gradient(135deg,var(--indigo),var(--violet));
-      display:flex; align-items:center; padding:0 8px;
-      font-size:10.5px; font-weight:700; color:#fff; white-space:nowrap;
-      box-shadow:0 2px 8px rgba(99,102,241,0.25);
-    }
-    .g-bar.crit { background:linear-gradient(135deg,var(--amber),var(--rose)); box-shadow:0 2px 8px rgba(244,63,94,0.28); }
-    .g-milestone {
-      position:absolute; top:1px; width:18px; height:18px; transform:rotate(45deg);
-      background:linear-gradient(135deg,var(--emerald),#0ea5e9); border-radius:3px;
-      box-shadow:0 2px 8px rgba(16,185,129,0.3);
-    }
-    .g-today { position:absolute; top:-6px; bottom:-6px; width:2px; background:var(--rose); opacity:0.7; }
-    .g-today::after { content:'Today'; position:absolute; top:-16px; left:50%; transform:translateX(-50%); font-size:9px; font-weight:700; color:var(--rose); white-space:nowrap; }
-    .g-legend { display:flex; flex-wrap:wrap; gap:16px; margin-top:16px; padding-top:14px; border-top:1px solid var(--border); }
-    .g-legend span { display:inline-flex; align-items:center; gap:7px; font-size:11.5px; color:var(--subtle); }
-    .g-chip { width:14px; height:14px; border-radius:4px; flex-shrink:0; }
-    .g-chip.normal { background:linear-gradient(135deg,var(--indigo),var(--violet)); }
-    .g-chip.crit { background:linear-gradient(135deg,var(--amber),var(--rose)); }
-    .g-chip.ms { background:linear-gradient(135deg,var(--emerald),#0ea5e9); transform:rotate(45deg); border-radius:2px; }
-
-    /* ── COMPARISON TABLE ── */
-    .compare-wrap { overflow-x:auto; margin:24px 0; border:1px solid var(--border); border-radius:12px; }
-    table.compare { width:100%; min-width:560px; border-collapse:collapse; font-size:13.5px; }
-    table.compare th, table.compare td { padding:12px 14px; text-align:left; border-bottom:1px solid var(--border); }
-    table.compare thead th { font-size:11px; letter-spacing:0.5px; text-transform:uppercase; color:var(--muted); font-weight:700; background:var(--surface); }
-    table.compare th.feat { color:var(--text); font-weight:600; }
-    table.compare tbody tr:last-child td { border-bottom:none; }
-    table.compare td.first { color:var(--text); font-weight:600; }
-    table.compare .yes { color:var(--emerald); font-weight:700; }
-    table.compare .no  { color:var(--muted); }
-    table.compare .mid { color:var(--amber); }
-    table.compare col.hl, table.compare th.hl { background:rgba(99,102,241,0.08); }
-    table.compare td.hl { background:rgba(99,102,241,0.06); }
-
-    /* ── WHO CARDS ── */
-    .who-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin:22px 0; }
-    .who-card { background:var(--surface); border:1px solid var(--border); border-radius:10px; padding:18px; }
-    .who-card strong { display:block; font-size:14px; font-weight:700; margin-bottom:6px; color:var(--text); }
-    .who-card p { font-size:13px; color:var(--subtle); line-height:1.6; margin:0; }
-
-    /* ── CTA BAND ── */
-    .cta-band { background:linear-gradient(135deg,rgba(99,102,241,0.12),rgba(139,92,246,0.08)); border:1px solid rgba(99,102,241,0.28); border-radius:16px; padding:34px 28px; text-align:center; margin:56px 0 8px; }
-    .cta-band h2 { margin:0 0 10px; font-size:clamp(20px,3vw,26px); }
-    .cta-band p { max-width:460px; margin:0 auto 22px; }
-    .btn-primary { background:linear-gradient(135deg,var(--indigo),var(--violet)); color:#fff; font-size:15px; font-weight:700; padding:13px 28px; border-radius:10px; text-decoration:none; transition:opacity 0.2s,transform 0.2s; display:inline-flex; align-items:center; gap:8px; }
-    .btn-primary:hover { opacity:0.9; transform:translateY(-1px); }
-
     footer { padding:48px 40px; text-align:center; border-top:1px solid var(--border); }
     .footer-logo { display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:10px; text-decoration:none; }
     .footer-tagline { font-size:13px; color:var(--muted); margin-bottom:20px; }
@@ -206,18 +121,18 @@
 
     @media(max-width:768px) {
       body > nav { padding:0 20px; }
-      .article { padding:100px 20px 30px; }
+
       .nav-right { display:none; }
       .nav-toggle { display:flex; }
       .mobile-menu { display:flex; }
     }
 
-    .article figure { margin:6px 0 22px; }
-    .article figure img { width:100%; height:auto; display:block; border-radius:12px; border:1px solid var(--border); }
-    .updated { font-size:13px; color:var(--muted); margin:-6px 0 18px; }
   </style>
+  <link rel="stylesheet" href="/comparison.css"/>
+  <link rel="stylesheet" href="/buyers.css"/>
+  <script defer src="/buyers.js"></script>
 </head>
-<body>
+<body class="project">
   <nav>
     <a href="/" class="logo">
       <img src="/logo-mark.svg" alt="" class="logo-mark"/>
@@ -227,7 +142,7 @@
       <a href="/#features" class="nav-link">Features</a>
       <a href="/#pricing" class="nav-link">Pricing</a>
       <a href="/#faq" class="nav-link">FAQ</a>
-      <a href="/feedback" class="nav-link">Feedback</a>
+      <a href="/free-gantt-chart-templates" class="nav-link">Templates</a>
       <a href="/#pricing" class="nav-cta">Get GanttOWN →</a>
     </div>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
@@ -240,47 +155,46 @@
     <a href="/#screenshots" class="mobile-link">Screenshots</a>
     <a href="/#pricing" class="mobile-link">Pricing</a>
     <a href="/#faq" class="mobile-link">FAQ</a>
-    <a href="/feedback" class="mobile-link">Feedback</a>
+    <a href="/free-gantt-chart-templates" class="mobile-link">Templates</a>
     <a href="/#pricing" class="mobile-link mobile-cta">Get GanttOWN →</a>
   </div>
-  <article class="article">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <a href="/">Home</a> &nbsp;›&nbsp; Microsoft Project alternative
-    </nav>
-    <span class="article-eyebrow">Switching to Mac</span>
-    <h1>A Microsoft Project alternative for Mac</h1>
-    <p class="updated">December 24, 2026</p>
-    <p class="lede">GanttOWN is a Mac scheduling app for teams that can work from a Microsoft Project XML export. Buy it once from $49, edit the schedule offline and send clients a PDF, Excel workbook or PNG.</p>
-    <div class="callout"><p><strong>Does your client require an editable .mpp file back?</strong> GanttOWN cannot open or save .mpp files directly. If that handoff is mandatory, keep Microsoft Project in your workflow.</p></div>
-    <h2>What does your team exchange?</h2>
-    <ul class="plain">
-      <li><strong>A starting schedule.</strong> Ask the sender for a Microsoft Project XML export. GanttOWN imports phases, owners, progress, dependencies and milestones. Save the result as a .gantt file on your Mac.</li>
-      <li><strong>A weekly progress report.</strong> Export a PDF for review, an Excel sheet for the numbers or a PNG for a slide. The recipient can read the report without GanttOWN.</li>
-      <li><strong>A shared working plan.</strong> With Team or Business, one person edits the shared file at a time. Others can open it read-only. If simultaneous editing is essential, this workflow won’t fit.</li>
-    </ul>
-    <p><a class="inline" href="/import-microsoft-project-on-mac">Follow the step-by-step XML import guide</a></p>
-    <figure>
-      <img loading="lazy" decoding="async" src="/images/schedule.png" width="2000" height="1097" alt="GanttOWN on Mac showing the Hendricks Remodel schedule, with phases, dependency arrows, a red critical path, and today's date."/>
-      <figcaption class="gantt-cap">The schedule in GanttOWN: phases, dependency arrows, and the critical path in red.</figcaption>
-    </figure>
-    <h2>What happens when a task slips?</h2>
-    <p>Imagine a kitchen remodel where the countertops can’t go in until the cabinets are installed. Link those tasks in GanttOWN. When the cabinets arrive two working days late, the dependent installation moves later. Check the red critical path to see which tasks determine the finish date.</p>
-    <p>If the cabinets arrive early, moving that task earlier leaves the installation date in place. You can confirm the installer’s availability before you move it.</p>
-    <h2>Check a real schedule before switching</h2>
-    <ul>
-      <li>Compare the imported owners, dependencies and milestone dates with the original plan.</li>
-      <li>Check weekends and holidays against your working calendar.</li>
-      <li>Move a dependent task on a copy of the plan and confirm the finish date.</li>
-      <li>Send a sample report to the person who will use it and confirm the format works.</li>
-    </ul>
-    <p>Solo starts at $49 for up to five members. Choose Team or Business if a project manager needs to approve date changes. <a class="inline" href="/gantt-chart-software-without-subscription">Compare one-time license prices and updates</a>.</p>
-
-    <div class="cta-band">
-      <h2>Plan your next project on Mac</h2>
-      <p>For macOS 13 or later. Every license includes a 14-day refund window.</p>
-      <a href="/#pricing" class="btn-primary">See pricing →</a>
-    </div>
-  </article>
+  <main>
+<div class="crumb"><a href="/">Home</a> / Microsoft Project alternative</div>
+<section class="hero"><div>
+<div class="kicker">A Microsoft Project alternative for Mac</div>
+<h1>“Can you send me <span>the new dates?”</span></h1>
+<p class="intro">The cabinets are two days late. Your client wants to know when they’ll have a kitchen again. Import a Microsoft Project XML file into GanttOWN, move the installation and share the revised plan from your Mac.</p>
+<div class="actions"><a class="buy" href="#compare">Check compatibility ↓</a><a href="/import-microsoft-project-on-mac">XML import guide</a></div>
+<small>From $49 once · macOS 13+ · No direct .mpp import or export</small>
+</div>
+<div class="mail">
+<div class="mailTop"><i></i><i></i><i></i><strong>Kitchen remodel</strong></div>
+<div class="thread"><div class="sender"><span>JL</span><div><b>Jamie Lee</b><small>To you · 9:14 AM</small></div></div>
+<p id="request">“We’re booking the movers. Could you send a PDF with the new finish date?”</p>
+<div class="report" aria-hidden="true"><div class="pageIcon">PDF</div><div class="mini"><b>Kitchen schedule</b><div><i></i><i></i><i></i><i></i></div></div></div>
+<div class="answer" aria-live="polite"><strong id="verdict">Yes, send a PDF.</strong><p id="response">Jamie can check the new date without installing GanttOWN.</p></div>
+<div class="format" hidden><label id="formatLabel">What does your client need?</label><div class="choices" role="group" aria-labelledby="formatLabel"><button aria-pressed="true">PDF</button><button aria-pressed="false">Excel</button><button aria-pressed="false">PNG</button><button aria-pressed="false">.mpp</button></div></div>
+</div></div></section>
+<section class="matrix" id="compare"><div class="kicker">Before you switch</div><h2>What has to go back to the client?</h2>
+<p class="intro">If you manage the schedule and the client reviews reports, GanttOWN can take it from here. If you both edit the same .mpp file, keep Microsoft Project in the workflow.</p>
+<table><thead><tr><th scope="col">Workflow</th><th scope="col">In GanttOWN on Mac</th><th scope="col">Check before switching</th></tr></thead><tbody>
+<tr><th scope="row">Receiving the plan</th><td>Import Microsoft Project XML, then save a .gantt file in Finder.</td><td>An .mpp file needs to be saved as XML in Microsoft Project first. Renaming it won’t work.</td></tr>
+<tr><th scope="row">Updating dates</th><td>Link tasks, track progress, compare a baseline and see the critical path in red.</td><td>Check owners, milestones, links and working days against the original schedule.</td></tr>
+<tr><th scope="row">Sending updates</th><td>Export a PDF for review, Excel for the numbers or PNG for slides.</td><td>If the contract calls for an editable .mpp file, GanttOWN can’t produce it.</td></tr>
+<tr><th scope="row">Working together</th><td>Team and Business add roles, inboxes and date approvals. One person edits the shared file while others can read it.</td><td>If several people need to edit simultaneously, this setup won’t fit.</td></tr>
+</tbody></table></section>
+<section class="switch"><div><div class="kicker">The first email</div><h2>All you got was an .mpp?</h2><p>Ask for the export and a reference copy. That gives you something to check your dates against.</p><a href="/import-microsoft-project-on-mac">Follow the import steps →</a></div>
+<div class="draft"><h3>Request an XML copy</h3><p id="message">Could you open the schedule in Microsoft Project and choose File → Save As → XML? Please send the XML file and a PDF of the current schedule so I can check the dates against your copy. Thanks!</p><button class="copy" hidden>Copy request</button><span role="status" id="copied"></span></div></section>
+<section class="tour"><div><div class="kicker">The two-day delay</div><h2>Can they book the movers?</h2><p>Countertops have to wait for cabinets. Link the tasks and a late cabinet installation pushes the countertop work back. Follow the red critical path to see whether the delay reaches move-in day.</p><p>Early delivery? The installer keeps the original date until you move it.</p><a href="/home-renovation-gantt-chart-template">Explore the remodel template →</a></div>
+<figure><button class="shot" id="expand" aria-label="Enlarge schedule screenshot"><img id="screen" src="/images/schedule.png" width="2000" height="1097" loading="lazy" alt="The Hendricks Remodel in GanttOWN, with linked tasks and the critical path outlined in red."/><span>Enlarge ↗</span></button><figcaption>The Hendricks Remodel in GanttOWN, with linked tasks and the critical path outlined in red.</figcaption></figure>
+<dialog id="detail" aria-label="GanttOWN schedule"><button id="closeDetail" autofocus>Close ×</button><div tabindex="0" aria-label="Scroll to explore screenshot"><img id="large" alt=""/></div></dialog></section>
+<section class="switch"><div><div class="kicker">A test run</div><h2>Try one project before moving the rest.</h2><p>Use a copy. Keep the original Microsoft Project file intact until you and the client are happy with the result.</p></div>
+<ol><li><strong>Import and compare.</strong>Choose File → Import and select the XML. Check phases, owners, progress, dependencies and milestones. Imported people count toward the license limit.</li>
+<li><strong>Check the calendar.</strong>Verify weekends and holidays. Move a linked task two working days later and confirm the finish date.</li>
+<li><strong>Send a sample.</strong>Export the format your client requested and check that they can use it for their next meeting.</li></ol></section>
+<section class="end"><h2>Keep the schedule on your Mac.</h2><p>Solo is $49 once for up to five members. For date approvals, choose Team or Business. All three work offline after activation.</p><a class="buy" href="/gantt-chart-software-without-subscription">Find my license →</a><small>macOS 13 or later · 14-day refund window</small></section>
+<div class="related"><a href="/import-microsoft-project-on-mac">XML import guide</a><a href="/omniplan-alternative">Compare OmniPlan</a><a href="/merlin-project-alternative">Compare Merlin Project</a></div>
+  </main>
   <footer>
     <a href="/" class="footer-logo">
       <img src="/logo-mark.svg" alt="" class="logo-mark"/>
