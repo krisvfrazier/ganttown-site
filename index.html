@@ -815,6 +815,8 @@
     .cinema .offer span{color:#b7c4df;font-size:14px}
     .cinema .projection{position:absolute;left:36%;width:68%;aspect-ratio:4/3;pointer-events:none;isolation:isolate}
     .cinema .projection>svg{display:block;width:100%;height:100%;overflow:visible;font-family:Inter,-apple-system,sans-serif}
+    .cinema .projection>.sky{position:absolute;inset:0;margin:auto;transform:translateZ(0)}
+    .cinema .projection>.schedule{position:relative;transform:translateZ(0)}
     .projection .ink{font-weight:650;paint-order:stroke;stroke:#11153540;stroke-width:1.6px;fill:white;letter-spacing:-.025em}
     .cinema .transport{position:absolute;bottom:6%;right:0;width:44px;height:44px;border-radius:50%;border:1px solid #a8beff38;cursor:pointer;display:grid;place-items:center;background:#17213c55;color:#b6c5e5;z-index:2}
     .cinema .transport:hover{background:#2d395ccc;color:white}
@@ -1009,11 +1011,10 @@
         <p class="tierNote">Inboxes and approvals on <strong>Team &amp; Business</strong> from $149</p>
       </div>
       <figure class="projection" role="img" aria-label="Alex is out sick and asks to finish Design on Friday, March 5 instead of Wednesday, March 3. Maya approves the request and tells Alex to rest up. Build and Review shift, and launch moves from March 16 to March 18, one day before the March 19 deadline.">
-        <svg viewBox="0 0 800 600" aria-hidden="true" focusable="false" fill="none">
+        <svg class="sky" viewBox="0 0 800 600" aria-hidden="true" focusable="false" fill="none">
           <defs>
             <radialGradient id="spectral"><stop stop-color="#6341ec" stop-opacity=".48"/><stop offset="1" stop-color="#4528bf" stop-opacity="0"/></radialGradient>
             <radialGradient id="ocean"><stop stop-color="#205bcf" stop-opacity=".35"/><stop offset="1" stop-color="#1160ef" stop-opacity="0"/></radialGradient>
-            <radialGradient id="emerald"><stop stop-color="#1df5c2" stop-opacity=".44"/><stop offset=".42" stop-color="#07caac" stop-opacity=".2"/><stop offset="1" stop-color="#00b69b" stop-opacity="0"/></radialGradient>
             <radialGradient id="halo"><stop stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
             <mask id="gridFade" maskUnits="userSpaceOnUse" x="-420" y="-350" width="1650" height="1100"><ellipse cx="340" cy="212" rx="650" ry="440" fill="url(#halo)"/></mask>
             <pattern id="plane" width="44" height="116" patternUnits="userSpaceOnUse" y="-58">
@@ -1021,17 +1022,24 @@
               <path d="M0 58H44" stroke="#adc7ff" opacity=".08"/>
               <circle r="2.2" fill="#adbcff" opacity=".55"/>
             </pattern>
+          </defs>
+          <ellipse id="violetSky" opacity=".77" cx="310" cy="198" rx="518" ry="305" fill="url(#spectral)"/>
+          <ellipse cx="495" cy="333" rx="445" ry="278" fill="url(#ocean)"/>
+          <g transform="matrix(1 -.165 -.38 1 146 160)">
+            <g id="field" mask="url(#gridFade)"><rect x="-420" y="-350" width="1650" height="1100" fill="url(#plane)"/></g>
+          </g>
+        </svg>
+        <svg class="schedule" viewBox="0 0 800 600" aria-hidden="true" focusable="false" fill="none">
+          <defs>
+            <radialGradient id="emerald"><stop stop-color="#1df5c2" stop-opacity=".44"/><stop offset=".42" stop-color="#07caac" stop-opacity=".2"/><stop offset="1" stop-color="#00b69b" stop-opacity="0"/></radialGradient>
             <linearGradient id="pearl" x2="0" y2="1"><stop stop-color="white" stop-opacity=".36"/><stop offset=".18" stop-color="white" stop-opacity=".06"/><stop offset=".65" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="#050334" stop-opacity=".15"/></linearGradient>
             <linearGradient id="goldEdge"><stop stop-color="#ff925d"/><stop offset="1" stop-color="#ffcc89"/></linearGradient>
             <linearGradient id="finishGlass" x2=".8" y2="1"><stop stop-color="#d2fff3"/><stop offset=".45" stop-color="#50fbd5"/><stop offset="1" stop-color="#03bea1"/></linearGradient>
-            <filter id="softLight" x="-80%" y="-100%" width="260%" height="350%"><feGaussianBlur stdDeviation="13"/></filter>
-            <filter id="pinLight" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="4"/></filter>
+            <radialGradient id="beacon"><stop stop-color="#3afedd" stop-opacity=".42"/><stop offset="1" stop-color="#3afedd" stop-opacity="0"/></radialGradient>
+            <radialGradient id="spark"><stop stop-color="#ffc46b"/><stop offset="1" stop-color="#ffb84a" stop-opacity="0"/></radialGradient>
           </defs>
-          <ellipse id="violetSky" cx="310" cy="198" rx="518" ry="305" fill="url(#spectral)"/>
-          <ellipse cx="495" cy="333" rx="445" ry="278" fill="url(#ocean)"/>
           <ellipse id="finishAura" cx="585" cy="410" rx="310" ry="210" fill="url(#emerald)"/>
           <g transform="matrix(1 -.165 -.38 1 146 160)">
-            <g id="field" mask="url(#gridFade)"><rect x="-420" y="-350" width="1650" height="1100" fill="url(#plane)"/></g>
             <g id="goal">
               <path d="M638 94V436" stroke="#ffd29b" stroke-dasharray="4 7" stroke-width="1.7" opacity=".8"/>
               <path d="M638 92V65l24 6-24 8" fill="#ffbf78" stroke="#ffd697" stroke-width="2" stroke-linejoin="round"/>
@@ -1041,7 +1049,7 @@
             <g id="glassTasks"></g>
             <g id="milestone">
               <circle id="wave" r="22" stroke="#71fadb" stroke-width="2"/>
-              <circle r="36" fill="#3afedd" opacity=".22" filter="url(#softLight)"/>
+              <circle r="62" fill="url(#beacon)"/>
               <path d="M-23 0 0 23 23 0V7L0 30-23 7Z" fill="#09766c"/>
               <path id="jewel" d="M-21 -3 -3 -21Q0 -24 3 -21L21 -3Q24 0 21 3L3 21Q0 24-3 21L-21 3Q-24 0-21-3" stroke="#c8fff3" stroke-width="1.5" fill="url(#finishGlass)"/>
               <path id="finishCheck" d="M-8 0 -2 6 9-7" stroke="#084c48" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1074,14 +1082,15 @@
   </section>
   <script>
   (function(){
-    const section=document.querySelector('.cinema'), svg=section.querySelector('svg');
+    const section=document.querySelector('.cinema'), svg=section.querySelector('.schedule'),projection=section.querySelector('.projection');
     const find=id=>svg.querySelector('#'+id), controls=section.querySelector('.transport');
     const make=(parent,type,attrs={})=>{
       const el=document.createElementNS('http://www.w3.org/2000/svg',type);
       for(const [key,value] of Object.entries(attrs))el.setAttribute(key,value);
       parent.appendChild(el);return el;
     };
-    const attr=(el,k,v)=>el.setAttribute(k,v);
+    // Reassigning unchanged SVG attributes invalidates the scene in WebKit.
+    const attr=(el,k,v)=>{if(el.getAttribute(k)!==String(v))el.setAttribute(k,v)};
     const move=(el,x,y)=>attr(el,'transform','translate('+x+' '+y+')');
     const alpha=(el,f)=>attr(el,'opacity',f);
     const motion=window.matchMedia?.('(prefers-reduced-motion: reduce)');
@@ -1098,7 +1107,10 @@
       make(gradient,'stop',{'stop-color':lo});
       make(gradient,'stop',{offset:1,'stop-color':hi});
       const group=make(find('glassTasks'),'g');
-      const glow=make(group,'rect',{x:-2,y:8,width:days*44,height:42,rx:16,fill:lo,filter:'url(#softLight)'});
+      const light=make(defs,'radialGradient',{id:'light'+index});
+      make(light,'stop',{'stop-color':lo});
+      make(light,'stop',{offset:1,'stop-color':lo,'stop-opacity':0});
+      const glow=make(group,'ellipse',{cx:days*22,cy:29,rx:days*32,ry:46,fill:'url(#light'+index+')'});
       const blocks=Array.from({length:days},(_,i)=>{
         const slab=make(group,'g');
         const face={width:44.6,height:48,rx:8};
@@ -1134,7 +1146,7 @@
       const arrow=make(group,'path',{d:'M-6 -7 0 0 6 -7',stroke:'#c5d4ff','stroke-width':2.7,'stroke-linejoin':'round','stroke-linecap':'round'});
       const trail=make(group,'path',{stroke:'#fff3d1','stroke-width':4,'stroke-linecap':'round',pathLength:1,'stroke-dasharray':'.25 1.5'});
       const ball=make(group,'g');
-      make(ball,'circle',{r:10,fill:'#ffb84a',filter:'url(#pinLight)'});
+      make(ball,'circle',{r:17,fill:'url(#spark)'});
       make(ball,'circle',{r:4.5,fill:'#fffcdb'});
       return {path,arrow,ball,trail};
     });
@@ -1169,7 +1181,7 @@
       at('.response').style.gridTemplateRows=reply+'fr';
       at('.response p').style.opacity=reply;
       write('.response','Of course. Rest up, Alex.',clock-9930,57);
-      svg.style.transform='translateY('+(-5*open)+'%) scale('+(1-.07*open)+')';
+      projection.style.transform='translate3d(0,'+(-5*open)+'%,0) scale('+(1-.07*open)+')';
       alpha(find('glassTasks'),1-.84*open);
       alpha(find('connectors'),1-.85*open);
       return open;
@@ -1178,18 +1190,22 @@
     marginLabel.textContent='1 day to spare';
     const inboxAt=8420,end=20150;
     let clock=end,run=false,inView=true,last=0,raf;
+    const sky=projection.querySelector('.sky');
+    let chartTime=-1,inboxOpacity=-1;
     function draw(){
       // Keep the original baseline on screen while the request is pending.
       const t=Math.min(clock,2850)+Math.max(0,clock-14400);
       const open=requestScene(clock);
       section.classList.toggle('showInbox',clock>=inboxAt&&clock<end);
       section.classList.toggle('showOwnership',clock===end);
+      // The schedule holds still while Alex and Maya type.
+      if(t===chartTime&&open===inboxOpacity)return;
+      chartTime=t;inboxOpacity=open;
       const fraction=(at,len)=>saturate((t-at)/len),ease=(at,len)=>smooth(fraction(at,len));
       const danger=ease(2950,480)*(1-ease(5260,830)),arrival=ease(5600,660);
       const expand=ease(3650,630);
       const start=[0,132+88*ease(3870,670),352+88*ease(4440,680),506+88*ease(5010,700)];
-      alpha(find('field'),1-.65*danger);
-      alpha(find('violetSky'),.77-.52*danger);
+      sky.style.opacity=1-.65*danger;
       alpha(aura,arrival*(.68+.32*(1-ease(6500,1800))));
       tasks.forEach(({blocks,group,face,name,glow},i)=>{
         const emphasis=i===0?danger:Math.sin(Math.PI*fraction(3610+i*565,900));
@@ -1535,22 +1551,26 @@
       const ease=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
       let lastPaint=-1;
       function paint(t){
-        // Skip idle holds and cap layout work while bars are moving.
-        const tick=t<1500?0:t>=6400?192:Math.floor(t*30/1000);
+        // Follow the display refresh rate, skipping the two static holds.
+        const tick=t<1500?0:t>=6400?6400:t;
         if(tick===lastPaint)return;
         lastPaint=tick;
         const a=ease((t-1500)/1400),b=ease((t-3100)/1100),c=ease((t-4200)/1000),d=ease((t-5500)/900);
         const start=[0,3+3*b,8+3*c,10+3*d],length=[3+3*a,5,2];
         bars.forEach((bar,i)=>{
-          bar.style.left=pct(start[i]);bar.style.width=pct(length[i]);
+          if(i===0)bar.style.width=pct(length[i]);
+          else bar.style.transform='translate3d('+((start[i]-[0,3,8][i])*100/length[i])+'%,0,0)';
           const x=(start[i]+length[i])*100,y=25+i*50,end=start[i+1]*100;
-          paths[i].setAttribute('d','M'+x+' '+y+' h12 v25 H'+end+' v25');
+          const line='M'+x+' '+y+' h12 v25 H'+end+' v25';
+          if(paths[i].getAttribute('d')!==line)paths[i].setAttribute('d',line);
         });
-        bars[0].textContent=Math.round(length[0])+'d';
+        const duration=Math.round(length[0])+'d';
+        if(bars[0].textContent!==duration)bars[0].textContent=duration;
         diamond.style.left=pct(start[3]);
         box.classList.toggle('critical',t>=5200);
         finish.hidden=t<6400;
-        text.textContent=t<1500?'The project is on track for November 13.':t<3100?'Demolition takes three extra working days.':t<5200?'Construction and inspection move with it.':t<6400?'The red outline marks the critical path.':'Handover moves three working days to November 18.';
+        const message=t<1500?'The project is on track for November 13.':t<3100?'Demolition takes three extra working days.':t<5200?'Construction and inspection move with it.':t<6400?'The red outline marks the critical path.':'Handover moves three working days to November 18.';
+        if(text.textContent!==message)text.textContent=message;
       }
       let elapsed=reduce.matches?7000:0,paused=reduce.matches,visible=false,frame=0,last=null;
       function run(now){
